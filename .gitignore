@@ -1,0 +1,13 @@
+# Ignore database files
+*.db
+*.log
+*.trx
+*.pxa
+*.lck
+
+# Ignore generated folders
+database/
+results/
+
+# Python cache
+__pycache__/

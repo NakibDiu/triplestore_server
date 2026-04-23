@@ -1,0 +1,19 @@
+{
+  "hardware_profiles": [
+    { "cpu_limit": 8, "memory_limit_gb": 32 },
+    { "cpu_limit": 16, "memory_limit_gb": 64 },
+    { "cpu_limit": 32, "memory_limit_gb": 128 }
+  ],
+  "query_workloads": [
+    "light.json",
+    "mixed.json",
+    "heavy.json"
+  ],
+  "concurrency_multipliers": [1, 2, 4],
+  "concurrency_fixed": [32, 48, 64, 80, 96],
+  "timeout_seconds": 60,
+  "experiment_rounds": 3,
+  "strict_mode": false,
+  "concurrency_mode": true,
+  "concurrency_multipliers_mode": false
+}

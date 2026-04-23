@@ -1,0 +1,2498 @@
+[
+  {
+    "query_id": "http://lsq.aksw.org/lsqQuery-TNaPanPmRV98PlJlPc2HEkf2a1ai8tgjex-BUO827lE",
+    "query_text": "PREFIX wde: <http://www.wikidata.org/entity/> PREFIX wdt: <http://www.wikidata.org/prop/direct/> SELECT   ?var1 WHERE { ?var1 wdt:P31 wde:Q860861 } ",
+    "performance": {
+      "latency_0": 1890.3110027313232,
+      "latency_1": 1898.7936973571773,
+      "latency_2": 1896.2101936340327,
+      "mean_latency": 1895.104964574178,
+      "min_latency": 1890.3110027313232,
+      "max_latency": 1898.7936973571773,
+      "time_outs": 0
+    }
+  },
+  {
+    "query_id": "http://lsq.aksw.org/lsqQuery-J06V1QOhok4fwp_gGIi4tmdhAgCQPJ5TJTugwPfflxw",
+    "query_text": "PREFIX wde: <http://www.wikidata.org/entity/> SELECT   ?var1 WHERE { ?var1 ?var2 wde:Q7318 ; ?var3 wde:Q36180 } ",
+    "performance": {
+      "latency_0": 1230.7639122009275,
+      "latency_1": 1209.334373474121,
+      "latency_2": 1208.1959247589111,
+      "mean_latency": 1216.098070144653,
+      "min_latency": 1208.1959247589111,
+      "max_latency": 1230.7639122009275,
+      "time_outs": 0
+    }
+  },
+  {
+    "query_id": "http://lsq.aksw.org/119",
+    "query_text": "SELECT * WHERE { ?x1 <http://www.wikidata.org/prop/direct/P27> <http://www.wikidata.org/entity/Q801> . }",
+    "performance": {
+      "latency_0": 1045.299053192139,
+      "latency_1": 1098.8194942474363,
+      "latency_2": 1072.4046230316162,
+      "mean_latency": 1072.1743901570635,
+      "min_latency": 1045.299053192139,
+      "max_latency": 1098.8194942474363,
+      "time_outs": 0
+    }
+  },
+  {
+    "query_id": "http://lsq.aksw.org/lsqQuery-CRPfvWRw-KGl7QgCKJGTSQME1RMSpaZsU0U3wUhHodE",
+    "query_text": "PREFIX wde: <http://www.wikidata.org/entity/> PREFIX wdt: <http://www.wikidata.org/prop/direct/> SELECT ?var1 ?var1Label WHERE { ?var1 wdt:P31 wde:Q11879590 ; wdt:P1705 ?var1Label } ",
+    "performance": {
+      "latency_0": 1785.5346202850342,
+      "latency_1": 1792.1507358551023,
+      "latency_2": 1811.9893074035645,
+      "mean_latency": 1796.5582211812336,
+      "min_latency": 1785.5346202850342,
+      "max_latency": 1811.9893074035645,
+      "time_outs": 0
+    }
+  },
+  {
+    "query_id": "http://lsq.aksw.org/lsqQuery-bKB96hutHL8RBdK0hC0_Jy4NOOwSAYjfWAMU_NRaTgo",
+    "query_text": "PREFIX wde: <http://www.wikidata.org/entity/> PREFIX wdt: <http://www.wikidata.org/prop/direct/> SELECT   ?var1 ?var2 ?var1Label WHERE { ?var1 wdt:P31 wde:Q5 ; wdt:P27 wde:Q29 OPTIONAL { ?var1 wdt:P569 ?var2 } ?var1 wdt:P21 wde:Q6581072 } ",
+    "performance": {
+      "latency_0": 1878.6838054656985,
+      "latency_1": 1874.3658065795896,
+      "latency_2": 1867.87223815918,
+      "mean_latency": 1873.6406167348223,
+      "min_latency": 1867.87223815918,
+      "max_latency": 1878.6838054656985,
+      "time_outs": 0
+    }
+  },
+  {
+    "query_id": "http://lsq.aksw.org/additionalWikidata16480",
+    "query_text": "SELECT ?var1 WHERE { ?var1 <http://www.wikidata.org/prop/direct/P131> ?var2 . ?var2 <http://www.wikidata.org/prop/direct/P131> * <http://www.wikidata.org/entity/Q488701> . ?var1 <http://www.wikidata.org/prop/direct/P31> ?var3 . ?var3 <http://www.wikidata.org/prop/direct/P279> * <http://www.wikidata.org/entity/Q56061> . } ",
+    "performance": {
+      "latency_0": 1073.014497756958,
+      "latency_1": 1104.3787002563477,
+      "latency_2": 1077.464580535889,
+      "mean_latency": 1084.9525928497314,
+      "min_latency": 1073.014497756958,
+      "max_latency": 1104.3787002563477,
+      "time_outs": 0
+    }
+  },
+  {
+    "query_id": "http://lsq.aksw.org/lsqQuery-EKLakgcSIVa_ABlvCBifqrVaoy5EcBowQyD--Jhg0wc",
+    "query_text": "PREFIX xsd: <http://www.w3.org/2001/XMLSchema#> PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#> PREFIX wdt: <http://www.wikidata.org/prop/direct/> SELECT ?var1 ?var2 WHERE { ?var1 wdt:P296 ?var3 OPTIONAL { ?var1 wdt:P17 ?var4 . ?var4 rdfs:label ?var2 FILTER ( lang(?var2) = \"en\" ) } } ",
+    "performance": {
+      "latency_0": 1415.3730869293213,
+      "latency_1": 1395.1568603515625,
+      "latency_2": 1417.186975479126,
+      "mean_latency": 1409.238974253337,
+      "min_latency": 1395.1568603515625,
+      "max_latency": 1417.186975479126,
+      "time_outs": 0
+    }
+  },
+  {
+    "query_id": "http://lsq.aksw.org/lsqQuery-187zPQb2mgu3NSsDyZjkruvtP5tS6T1jw43kkOFR5PI",
+    "query_text": "PREFIX xsd: <http://www.w3.org/2001/XMLSchema#> PREFIX wdt: <http://www.wikidata.org/prop/direct/> SELECT   ?var1 WHERE { ?var1 wdt:P580 ?var2 ; wdt:P582 ?var3 FILTER ( ( ?var2 >= \"1959-06-01T00:00:00Z\"^^xsd:dateTime ) && ( ?var2 <= \"1969-06-31T23:59:59Z\"^^xsd:dateTime ) ) FILTER ( ( ?var3 >= \"1969-06-01T00:00:00Z\"^^xsd:dateTime ) && ( ?var3 <= \"1979-06-31T23:59:59Z\"^^xsd:dateTime ) ) } ",
+    "performance": {
+      "latency_0": 1097.7287292480469,
+      "latency_1": 1072.0007419586182,
+      "latency_2": 1094.6605205535889,
+      "mean_latency": 1088.129997253418,
+      "min_latency": 1072.0007419586182,
+      "max_latency": 1097.7287292480469,
+      "time_outs": 0
+    }
+  },
+  {
+    "query_id": "http://lsq.aksw.org/lsqQuery-3XbD5cNTeuof8n55VOqv0D3bmJE2GeeeIFHMyAcH7Q8",
+    "query_text": "PREFIX xsd: <http://www.w3.org/2001/XMLSchema#> PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#> PREFIX wdt: <http://www.wikidata.org/prop/direct/> SELECT ?var1 ?var1Label WHERE { ?var1 wdt:P296 ?var2 OPTIONAL { ?var1 wdt:P17 ?var3 . ?var3 rdfs:label ?var4 FILTER ( lang(?var4) = \"en\" ) } } ",
+    "performance": {
+      "latency_0": 1523.2744216918943,
+      "latency_1": 1560.5695247650146,
+      "latency_2": 1574.2223262786863,
+      "mean_latency": 1552.688757578532,
+      "min_latency": 1523.2744216918943,
+      "max_latency": 1574.2223262786863,
+      "time_outs": 0
+    }
+  },
+  {
+    "query_id": "http://lsq.aksw.org/lsqQuery-1w99taOLis55v2wEde3kdRAaPj0pguS5vAPEaPVahME",
+    "query_text": "PREFIX xsd: <http://www.w3.org/2001/XMLSchema#> PREFIX wdt: <http://www.wikidata.org/prop/direct/> SELECT   ?var1 WHERE { ?var1 wdt:P570 ?var2 FILTER ( ( ?var2 >= \"1943-01-01T00:00:00Z\"^^xsd:dateTime ) && ( ?var2 <= \"1943-12-31T23:59:59Z\"^^xsd:dateTime ) ) } ",
+    "performance": {
+      "latency_0": 1346.959114074707,
+      "latency_1": 1327.2981643676758,
+      "latency_2": 1344.8803424835205,
+      "mean_latency": 1339.7125403086343,
+      "min_latency": 1327.2981643676758,
+      "max_latency": 1346.959114074707,
+      "time_outs": 0
+    }
+  },
+  {
+    "query_id": "http://lsq.aksw.org/lsqQuery-IsFhsbPt6BlSipo2I13iquga4i6r3ks4ab2OaHpwsYE",
+    "query_text": "PREFIX xsd: <http://www.w3.org/2001/XMLSchema#> PREFIX wdt: <http://www.wikidata.org/prop/direct/> SELECT   ?var1 WHERE { ?var1 wdt:P570 ?var2 FILTER ( ( ?var2 >= \"1990-04-01T00:00:00Z\"^^xsd:dateTime ) && ( ?var2 <= \"1990-04-31T23:59:59Z\"^^xsd:dateTime ) ) } ",
+    "performance": {
+      "latency_0": 1087.7752304077148,
+      "latency_1": 1061.25807762146,
+      "latency_2": 1078.9504051208496,
+      "mean_latency": 1075.994571050008,
+      "min_latency": 1061.25807762146,
+      "max_latency": 1087.7752304077148,
+      "time_outs": 0
+    }
+  },
+  {
+    "query_id": "http://lsq.aksw.org/618",
+    "query_text": "SELECT * WHERE { ?x1 <http://www.wikidata.org/prop/direct/P17> <http://www.wikidata.org/entity/Q794> . ?x1 <http://www.wikidata.org/prop/direct/P31> <http://www.wikidata.org/entity/Q532> . }",
+    "performance": {
+      "latency_0": 2030.9302806854248,
+      "latency_1": 2006.875991821289,
+      "latency_2": 2023.946046829224,
+      "mean_latency": 2020.5841064453125,
+      "min_latency": 2006.875991821289,
+      "max_latency": 2030.9302806854248,
+      "time_outs": 0
+    }
+  },
+  {
+    "query_id": "http://lsq.aksw.org/lsqQuery-JbLCVYuO91_m614rJmf3FoUE4ZFl31-o4sfGKUQbeSIzeroOrMore",
+    "query_text": "PREFIX wde: <http://www.wikidata.org/entity/> SELECT   ?var1 ?var1Label WHERE { ?var1 <http://www.wikidata.org/prop/direct/P31>/(<http://www.wikidata.org/prop/direct/P279>)* wde:Q1931388 } ",
+    "performance": {
+      "latency_0": 1174.8361587524414,
+      "latency_1": 1177.5035858154297,
+      "latency_2": 1168.1900024414062,
+      "mean_latency": 1173.509915669759,
+      "min_latency": 1168.1900024414062,
+      "max_latency": 1177.5035858154297,
+      "time_outs": 0
+    }
+  },
+  {
+    "query_id": "http://lsq.aksw.org/lsqQuery-KVH-07mkzXu87K10fTlGys_gEm5WHugeMi9UaUm-uzw",
+    "query_text": "PREFIX xsd: <http://www.w3.org/2001/XMLSchema#> PREFIX wdt: <http://www.wikidata.org/prop/direct/> SELECT   ?var1 WHERE { ?var1 wdt:P569 ?var2 FILTER ( ( ?var2 >= \"1947-01-01T00:00:00Z\"^^xsd:dateTime ) && ( ?var2 <= \"1947-12-31T23:59:59Z\"^^xsd:dateTime ) ) } ",
+    "performance": {
+      "latency_0": 1865.1440143585205,
+      "latency_1": 1828.5322189331048,
+      "latency_2": 1855.8802604675293,
+      "mean_latency": 1849.852164586385,
+      "min_latency": 1828.5322189331048,
+      "max_latency": 1865.1440143585205,
+      "time_outs": 0
+    }
+  },
+  {
+    "query_id": "http://lsq.aksw.org/additionalWikidata67313",
+    "query_text": "SELECT   ?var1Label ?var2 WHERE { ?var2 <http://www.w3.org/2000/01/rdf-schema#label> ?var1Label . FILTER ( ( CONTAINS ( STR ( ?var1Label ) , \"string1\" ) ) ) . ?var3 <http://www.wikidata.org/prop/direct/P31> ?var2 . ?var3 <http://www.wikidata.org/prop/direct/P17> ?var4 . FILTER ( ( ( ?var4 = <http://www.wikidata.org/entity/Q39> ) || ( ?var4 = <http://www.wikidata.org/entity/Q183> ) ) ) . } ",
+    "performance": {
+      "latency_0": 1903.6400318145752,
+      "latency_1": 1810.3461265563965,
+      "latency_2": 1864.66121673584,
+      "mean_latency": 1859.549125035604,
+      "min_latency": 1810.3461265563965,
+      "max_latency": 1903.6400318145752,
+      "time_outs": 0
+    }
+  },
+  {
+    "query_id": "http://lsq.aksw.org/lsqQuery-X5x7_aClfPihNsckLUFXxoTQ6slM0LWcUAIrS5_NNLM",
+    "query_text": "PREFIX wde: <http://www.wikidata.org/entity/> PREFIX wdt: <http://www.wikidata.org/prop/direct/> SELECT   * WHERE { ?var1 wdt:P31 wde:Q55488 ; ?var2 wde:Q183 ; wdt:P625 ?var3 } ",
+    "performance": {
+      "latency_0": 1035.8123779296875,
+      "latency_1": 1130.243539810181,
+      "latency_2": 1153.087139129639,
+      "mean_latency": 1106.3810189565022,
+      "min_latency": 1035.8123779296875,
+      "max_latency": 1153.087139129639,
+      "time_outs": 0
+    }
+  },
+  {
+    "query_id": "http://lsq.aksw.org/additionalWikidata114062zeroOrMore",
+    "query_text": "SELECT( COUNT (   ?var1 ) AS ?var2 ) WHERE { ?var1 ( <http://www.wikidata.org/prop/direct/P31> / <http://www.wikidata.org/prop/direct/P279> *) <http://www.wikidata.org/entity/Q732577> . } ",
+    "performance": {
+      "latency_0": 1807.753562927246,
+      "latency_1": 1814.8880004882808,
+      "latency_2": 1806.230068206787,
+      "mean_latency": 1809.6238772074385,
+      "min_latency": 1806.230068206787,
+      "max_latency": 1814.8880004882808,
+      "time_outs": 0
+    }
+  },
+  {
+    "query_id": "http://lsq.aksw.org/lsqQuery-m9j4usaS4_XCiOIknCy0Ld_VcYiNVVF2Kix6LL_N7CQ",
+    "query_text": "PREFIX wde: <http://www.wikidata.org/entity/> PREFIX wdt: <http://www.wikidata.org/prop/direct/> SELECT ?var1 ?var2 WHERE { ?var1 wdt:P106 wde:Q4964182 ; wdt:P19 ?var2 } ",
+    "performance": {
+      "latency_0": 1186.8867874145508,
+      "latency_1": 1191.3936138153076,
+      "latency_2": 1194.021463394165,
+      "mean_latency": 1190.7672882080078,
+      "min_latency": 1186.8867874145508,
+      "max_latency": 1194.021463394165,
+      "time_outs": 0
+    }
+  },
+  {
+    "query_id": "http://lsq.aksw.org/lsqQuery-ZGIFWHJs5TyHMXHjlTOENNQat4EBwYYgva1YYnwho7A",
+    "query_text": "PREFIX wdt: <http://www.wikidata.org/prop/direct/> SELECT * WHERE { ?var1 wdt:P3345 ?var2 } ",
+    "performance": {
+      "latency_0": 1607.6138019561768,
+      "latency_1": 1682.8556060791016,
+      "latency_2": 1632.1353912353516,
+      "mean_latency": 1640.8682664235432,
+      "min_latency": 1607.6138019561768,
+      "max_latency": 1682.8556060791016,
+      "time_outs": 0
+    }
+  },
+  {
+    "query_id": "http://lsq.aksw.org/lsqQuery-2NfU5KAqZ3KhVqV_1njCBxzJKWJblysS734-j0cr9wA",
+    "query_text": "PREFIX wde: <http://www.wikidata.org/entity/> PREFIX wdt: <http://www.wikidata.org/prop/direct/> SELECT ?var1 ?var2 WHERE { ?var1 wdt:P463 wde:Q123885 ; wdt:P21 ?var2 } ",
+    "performance": {
+      "latency_0": 1228.1367778778076,
+      "latency_1": 1230.6723594665527,
+      "latency_2": 1233.185052871704,
+      "mean_latency": 1230.6647300720217,
+      "min_latency": 1228.1367778778076,
+      "max_latency": 1233.185052871704,
+      "time_outs": 0
+    }
+  },
+  {
+    "query_id": "http://lsq.aksw.org/1408",
+    "query_text": "SELECT * WHERE { ?x1 <http://www.wikidata.org/prop/direct/P31> <http://www.wikidata.org/entity/Q820655> . OPTIONAL { ?x1 <http://www.wikidata.org/prop/direct/P569> ?x2 . } OPTIONAL { ?x1 <http://www.wikidata.org/prop/direct/P21> ?x3 . } OPTIONAL { ?x1 <http://www.wikidata.org/prop/direct/P27> ?x4 . } }",
+    "performance": {
+      "latency_0": 1052.9534816741943,
+      "latency_1": 1070.509433746338,
+      "latency_2": 1105.7193279266355,
+      "mean_latency": 1076.3940811157229,
+      "min_latency": 1052.9534816741943,
+      "max_latency": 1105.7193279266355,
+      "time_outs": 0
+    }
+  },
+  {
+    "query_id": "http://lsq.aksw.org/lsqQuery-G9TP0maUWpyoNnkBqYMYgkiiwdWku_wdiA2BeZmi0Hw",
+    "query_text": "PREFIX wdt: <http://www.wikidata.org/prop/direct/> SELECT   ?var1 ?var2 WHERE { ?var1 wdt:P2788 ?var2 } ",
+    "performance": {
+      "latency_0": 1237.128496170044,
+      "latency_1": 1293.203830718994,
+      "latency_2": 1307.14750289917,
+      "mean_latency": 1279.159943262736,
+      "min_latency": 1237.128496170044,
+      "max_latency": 1307.14750289917,
+      "time_outs": 0
+    }
+  },
+  {
+    "query_id": "http://lsq.aksw.org/additionalWikidata24673",
+    "query_text": "SELECT   ?var1 WHERE { { ?var2 <http://www.wikidata.org/prop/direct/P106> ?var3 . ?var3 <http://www.wikidata.org/prop/direct/P279> * <http://www.wikidata.org/entity/Q2066131> . ?var2 <http://www.wikidata.org/prop/direct/P735> ?var4 . ?var4 <http://www.w3.org/2000/01/rdf-schema#label> ?var1 . FILTER ( ( ( LANG ( ?var1 ) = \"fa\" ) ) ) . } } ",
+    "performance": {
+      "latency_0": 1469.466209411621,
+      "latency_1": 1468.198537826538,
+      "latency_2": 1561.2478256225586,
+      "mean_latency": 1499.637524286906,
+      "min_latency": 1468.198537826538,
+      "max_latency": 1561.2478256225586,
+      "time_outs": 0
+    }
+  },
+  {
+    "query_id": "http://lsq.aksw.org/1287",
+    "query_text": "SELECT * WHERE { ?x1 <http://www.wikidata.org/prop/direct/P31> <http://www.wikidata.org/entity/Q3624078> . OPTIONAL { ?x1 <http://www.wikidata.org/prop/direct/P30> ?x2 . } OPTIONAL { ?x1 <http://www.wikidata.org/prop/direct/P37> ?x3 . } OPTIONAL { ?x3 <http://www.wikidata.org/prop/direct/P220> ?x4 . } OPTIONAL { ?x1 <http://www.wikidata.org/prop/direct/P38> ?x5 . } OPTIONAL { ?x1 <http://www.wikidata.org/prop/direct/P122> ?x6 . } }",
+    "performance": {
+      "latency_0": 1417.3696041107178,
+      "latency_1": 1411.737680435181,
+      "latency_2": 1405.3115844726562,
+      "mean_latency": 1411.4729563395183,
+      "min_latency": 1405.3115844726562,
+      "max_latency": 1417.3696041107178,
+      "time_outs": 0
+    }
+  },
+  {
+    "query_id": "http://lsq.aksw.org/lsqQuery-S-C40G2MCFDVbc54VZ934zv_TMh8f3lmNz3-LcRh3rU",
+    "query_text": "PREFIX wde: <http://www.wikidata.org/entity/> PREFIX wdt: <http://www.wikidata.org/prop/direct/> PREFIX url: <http://schema.org/> SELECT ?var1 ?var2 WHERE { ?var1 wdt:P762 _:b0 OPTIONAL { ?var1 url:description ?var3 } FILTER ( ! bound(?var3) ) ?var1 wdt:P131 ?var2 . ?var2 wdt:P31 wde:Q5153359 } ",
+    "performance": {
+      "latency_0": 1339.507818222046,
+      "latency_1": 1310.0638389587402,
+      "latency_2": 1317.424774169922,
+      "mean_latency": 1322.332143783569,
+      "min_latency": 1310.0638389587402,
+      "max_latency": 1339.507818222046,
+      "time_outs": 0
+    }
+  },
+  {
+    "query_id": "http://lsq.aksw.org/lsqQuery-H8YthRmWg5hZcLXHkTkY2VKT7bUXBkX9E6Z5wpEGNq0",
+    "query_text": "PREFIX xsd: <http://www.w3.org/2001/XMLSchema#> PREFIX wdt: <http://www.wikidata.org/prop/direct/> SELECT   ?var1 WHERE { ?var1 wdt:P580 ?var2 ; wdt:P582 ?var3 FILTER ( ( ?var2 >= \"1996-01-01T00:00:00Z\"^^xsd:dateTime ) && ( ?var2 <= \"2006-12-31T23:59:59Z\"^^xsd:dateTime ) ) FILTER ( ( ?var3 >= \"2006-01-01T00:00:00Z\"^^xsd:dateTime ) && ( ?var3 <= \"2016-12-31T23:59:59Z\"^^xsd:dateTime ) ) } ",
+    "performance": {
+      "latency_0": 1353.4667491912842,
+      "latency_1": 1363.6488914489746,
+      "latency_2": 1370.9793090820312,
+      "mean_latency": 1362.698316574097,
+      "min_latency": 1353.4667491912842,
+      "max_latency": 1370.9793090820312,
+      "time_outs": 0
+    }
+  },
+  {
+    "query_id": "http://lsq.aksw.org/lsqQuery-o4hh9-1C8yv8f1SwsBA2SoOmjdeSr65oQeLZeFA8U8woneOrMore",
+    "query_text": "PREFIX wde: <http://www.wikidata.org/entity/> PREFIX wdt: <http://www.wikidata.org/prop/direct/> SELECT ?var1 WHERE { ?var1 wdt:P31 wde:Q13100073 . ?var1 (wdt:P131)+ wde:Q46913 } ",
+    "performance": {
+      "latency_0": 1184.6177577972412,
+      "latency_1": 1219.7258472442627,
+      "latency_2": 1177.2823333740234,
+      "mean_latency": 1193.8753128051758,
+      "min_latency": 1177.2823333740234,
+      "max_latency": 1219.7258472442627,
+      "time_outs": 0
+    }
+  },
+  {
+    "query_id": "http://lsq.aksw.org/lsqQuery-IW3rkJgN4Km3e_XyRNDuglwNkfccs2oaE4f76dgo7qc",
+    "query_text": "PREFIX xsd: <http://www.w3.org/2001/XMLSchema#> PREFIX wdt: <http://www.wikidata.org/prop/direct/> SELECT ?var1 ?var2 ?var3 WHERE { BIND(iri(concat(\"string1\", ?var2)) AS ?var3) ?var1 wdt:P2347 ?var2 } ",
+    "performance": {
+      "latency_0": 1573.0948448181152,
+      "latency_1": 1556.3859939575195,
+      "latency_2": 1570.5609321594238,
+      "mean_latency": 1566.6805903116865,
+      "min_latency": 1556.3859939575195,
+      "max_latency": 1573.0948448181152,
+      "time_outs": 0
+    }
+  },
+  {
+    "query_id": "http://lsq.aksw.org/lsqQuery-Bhy7Q3ze94Dq3PNHGO5dH5fpLiJ0ziwoBvr81Oqt8GY",
+    "query_text": "PREFIX wde: <http://www.wikidata.org/entity/> PREFIX wdt: <http://www.wikidata.org/prop/direct/> SELECT ?var1 WHERE { ?var1 wdt:P31 wde:Q33506 } ",
+    "performance": {
+      "latency_0": 1603.2485961914062,
+      "latency_1": 1588.2947444915771,
+      "latency_2": 1585.8421325683594,
+      "mean_latency": 1592.4618244171145,
+      "min_latency": 1585.8421325683594,
+      "max_latency": 1603.2485961914062,
+      "time_outs": 0
+    }
+  },
+  {
+    "query_id": "http://lsq.aksw.org/lsqQuery-VuYtL71GzYjwPMuognWZboS5kfPfXjAat8EJuVquZ7g",
+    "query_text": "PREFIX wde: <http://www.wikidata.org/entity/> SELECT ?var1 ?var2 WHERE { ?var1 ?var3 wde:Q1726 } ",
+    "performance": {
+      "latency_0": 1553.8339614868164,
+      "latency_1": 1522.6728916168213,
+      "latency_2": 1559.6704483032229,
+      "mean_latency": 1545.3924338022869,
+      "min_latency": 1522.6728916168213,
+      "max_latency": 1559.6704483032229,
+      "time_outs": 0
+    }
+  },
+  {
+    "query_id": "http://lsq.aksw.org/lsqQuery-JJqS_XoS-cn1h257BFzDosnUyS82HHNh-xnrQgeWc-A",
+    "query_text": "PREFIX wde: <http://www.wikidata.org/entity/> PREFIX wdt: <http://www.wikidata.org/prop/direct/> SELECT ?var1 ?var2 WHERE { ?var1 wdt:P31 wde:Q11424 ; wdt:P915 ?var2 } ",
+    "performance": {
+      "latency_0": 1808.622121810913,
+      "latency_1": 1812.2897148132324,
+      "latency_2": 1816.267251968384,
+      "mean_latency": 1812.393029530843,
+      "min_latency": 1808.622121810913,
+      "max_latency": 1816.267251968384,
+      "time_outs": 0
+    }
+  },
+  {
+    "query_id": "http://lsq.aksw.org/lsqQuery-H1CadTu_M_cRF4IB2VnSnT208a6Td5pKWg4al3kppMwzeroOrMore",
+    "query_text": "PREFIX wde: <http://www.wikidata.org/entity/> PREFIX wdt: <http://www.wikidata.org/prop/direct/> SELECT ?var1 ?var1Label ?var2Label ?var3Label WHERE { ?var1 wdt:P31/(wdt:P279)* wde:Q515 . ?var1 wdt:P1082 ?var2 ; wdt:P17 ?var3 } ",
+    "performance": {
+      "latency_0": 1329.9195766448977,
+      "latency_1": 1317.9233074188232,
+      "latency_2": 1340.578556060791,
+      "mean_latency": 1329.4738133748372,
+      "min_latency": 1317.9233074188232,
+      "max_latency": 1340.578556060791,
+      "time_outs": 0
+    }
+  },
+  {
+    "query_id": "http://lsq.aksw.org/lsqQuery-R2V7Og9XS1yF4HtmcE_CfYEp-1oJt1KrdQe6Sx0sBFw",
+    "query_text": "PREFIX xsd: <http://www.w3.org/2001/XMLSchema#> PREFIX wdt: <http://www.wikidata.org/prop/direct/> SELECT   ?var1 WHERE { ?var1 wdt:P569 ?var2 FILTER ( ( ?var2 >= \"1982-01-01T00:00:00Z\"^^xsd:dateTime ) && ( ?var2 <= \"1982-12-31T23:59:59Z\"^^xsd:dateTime ) ) } ",
+    "performance": {
+      "latency_0": 1542.0019626617432,
+      "latency_1": 1613.8412952423096,
+      "latency_2": 1556.5431118011477,
+      "mean_latency": 1570.7954565684,
+      "min_latency": 1542.0019626617432,
+      "max_latency": 1613.8412952423096,
+      "time_outs": 0
+    }
+  },
+  {
+    "query_id": "http://lsq.aksw.org/lsqQuery-o-NBxzR0BdACBA3aImrNu5Tz0qeiWDXVK-5BuZ7cUhc",
+    "query_text": "PREFIX wde: <http://www.wikidata.org/entity/> PREFIX wdt: <http://www.wikidata.org/prop/direct/> SELECT ?var1 WHERE { ?var1 wdt:P31 wde:Q13100073 . ?var1 (wdt:P131)+ wde:Q45761 } ",
+    "performance": {
+      "latency_0": 1750.8983612060547,
+      "latency_1": 1737.7686500549316,
+      "latency_2": 1730.339527130127,
+      "mean_latency": 1739.668846130371,
+      "min_latency": 1730.339527130127,
+      "max_latency": 1750.8983612060547,
+      "time_outs": 0
+    }
+  },
+  {
+    "query_id": "http://lsq.aksw.org/lsqQuery-stAEcF72vTSMdqB-n6cTC-k5yr_CMSrHZBLqdi96Vo0zeroOrMore",
+    "query_text": "PREFIX wde: <http://www.wikidata.org/entity/> PREFIX wdt: <http://www.wikidata.org/prop/direct/> SELECT ?var1 WHERE { ?var1 wdt:P31 wde:Q39715 ; wdt:P131 ?var2 . ?var2 (wdt:P131)* wde:Q55 } ",
+    "performance": {
+      "latency_0": 1143.683671951294,
+      "latency_1": 1147.590398788452,
+      "latency_2": 1250.349521636963,
+      "mean_latency": 1180.541197458903,
+      "min_latency": 1143.683671951294,
+      "max_latency": 1250.349521636963,
+      "time_outs": 0
+    }
+  },
+  {
+    "query_id": "http://lsq.aksw.org/additionalWikidata24214",
+    "query_text": "SELECT   ?var1 WHERE { ?var2 ?var3 ?var4 . } ",
+    "performance": {
+      "latency_0": 1294.6295738220217,
+      "latency_1": 1260.8680725097656,
+      "latency_2": 1263.740062713623,
+      "mean_latency": 1273.07923634847,
+      "min_latency": 1260.8680725097656,
+      "max_latency": 1294.6295738220217,
+      "time_outs": 0
+    }
+  },
+  {
+    "query_id": "http://lsq.aksw.org/88",
+    "query_text": "SELECT * WHERE { ?x1 <http://www.wikidata.org/prop/direct/P17> <http://www.wikidata.org/entity/Q41> . }",
+    "performance": {
+      "latency_0": 2086.742877960205,
+      "latency_1": 2088.763952255249,
+      "latency_2": 2085.160970687866,
+      "mean_latency": 2086.889266967773,
+      "min_latency": 2085.160970687866,
+      "max_latency": 2088.763952255249,
+      "time_outs": 0
+    }
+  },
+  {
+    "query_id": "http://lsq.aksw.org/lsqQuery-cVLToiV1bn5Ebkqux0d3iv6pL79ID0fABJksZ1v1-uc",
+    "query_text": "PREFIX xsd: <http://www.w3.org/2001/XMLSchema#> PREFIX wdt: <http://www.wikidata.org/prop/direct/> SELECT (COUNT(  ?var1) AS ?var2) WHERE { ?var1 wdt:P345 ?var3 FILTER regex(?var3, \"tt\") } ",
+    "performance": {
+      "latency_0": 1737.1351718902588,
+      "latency_1": 1762.7191543579102,
+      "latency_2": 1625.7641315460205,
+      "mean_latency": 1708.5394859313965,
+      "min_latency": 1625.7641315460205,
+      "max_latency": 1762.7191543579102,
+      "time_outs": 0
+    }
+  },
+  {
+    "query_id": "http://lsq.aksw.org/additionalWikidata119711zeroOrMore",
+    "query_text": "SELECT ?var1 ?var1Label WHERE { ?var1 <http://www.wikidata.org/prop/direct/P31> <http://www.wikidata.org/entity/Q13442814> . ?var1 <http://www.wikidata.org/prop/direct/P932> ?var2 . ?var1 <http://www.w3.org/2000/01/rdf-schema#label> ?var1Label . FILTER ( ( ( LANG ( ?var1Label ) = \"en\" ) ) ) . FILTER ( ( STRENDS ( STR ( ?var1Label ) , \"*.\" ) ) ) . ?var1 <http://www.wikidata.org/prop/direct/P577> ?var3 . FILTER ( ( ( ?var3 >= \"2000-01-01T00:00:00Z\"^^<http://www.w3.org/2001/XMLSchema#dateTime> ) ) ) . FILTER ( ( ( ?var3 <= \"2001-01-01T00:00:00Z\"^^<http://www.w3.org/2001/XMLSchema#dateTime> ) ) ) . } ",
+    "performance": {
+      "latency_0": 1006.152868270874,
+      "latency_1": 1005.6805610656738,
+      "latency_2": 1238.5478019714355,
+      "mean_latency": 1083.4604104359944,
+      "min_latency": 1005.6805610656738,
+      "max_latency": 1238.5478019714355,
+      "time_outs": 0
+    }
+  },
+  {
+    "query_id": "http://lsq.aksw.org/1317",
+    "query_text": "SELECT * WHERE { ?x1 <http://www.wikidata.org/prop/direct/P31> <http://www.wikidata.org/entity/Q570116> . OPTIONAL { ?x1 <http://www.wikidata.org/prop/direct/P31> ?x2 . } OPTIONAL { ?x1 <http://www.wikidata.org/prop/direct/P131> ?x3 . } OPTIONAL { ?x1 <http://www.wikidata.org/prop/direct/P625> ?x4 . } OPTIONAL { ?x1 <http://www.wikidata.org/prop/direct/P1174> ?x5 . } }",
+    "performance": {
+      "latency_0": 1320.4023838043213,
+      "latency_1": 1304.249286651611,
+      "latency_2": 1308.1743717193604,
+      "mean_latency": 1310.942014058431,
+      "min_latency": 1304.249286651611,
+      "max_latency": 1320.4023838043213,
+      "time_outs": 0
+    }
+  },
+  {
+    "query_id": "http://lsq.aksw.org/additionalWikidata80722",
+    "query_text": "SELECT( COUNT (   ?var1 ) AS ?var2 ) WHERE { ?var1 ( <http://www.wikidata.org/prop/direct/P31> / <http://www.wikidata.org/prop/direct/P279> *) <http://www.wikidata.org/entity/Q82794> . OPTIONAL { ?var1 <http://www.wikidata.org/prop/direct/P17> ?var3 . } FILTER ( ( BOUND ( ?var3 ) ) ) . } ",
+    "performance": {
+      "latency_0": 1454.5156955718994,
+      "latency_1": 1380.9669017791748,
+      "latency_2": 1480.1790714263916,
+      "mean_latency": 1438.5538895924883,
+      "min_latency": 1380.9669017791748,
+      "max_latency": 1480.1790714263916,
+      "time_outs": 0
+    }
+  },
+  {
+    "query_id": "http://lsq.aksw.org/lsqQuery-qNH6AanPrE4L6Qqx3npdS0yJTPMmQuiWWtgnqj1ASMo",
+    "query_text": "PREFIX wde: <http://www.wikidata.org/entity/> SELECT ?var1 WHERE { ?var1 <http://www.wikidata.org/prop/direct/P31>/(<http://www.wikidata.org/prop/direct/P279>)* wde:Q837766 } ",
+    "performance": {
+      "latency_0": 1584.594964981079,
+      "latency_1": 1574.5227336883545,
+      "latency_2": 1567.4457550048828,
+      "mean_latency": 1575.5211512247722,
+      "min_latency": 1567.4457550048828,
+      "max_latency": 1584.594964981079,
+      "time_outs": 0
+    }
+  },
+  {
+    "query_id": "http://lsq.aksw.org/lsqQuery-HtO04lX2bInmwa5sQLq0ATKAifyo8Bg-X4qSdbMbuIg",
+    "query_text": "PREFIX wde: <http://www.wikidata.org/entity/> PREFIX wdt: <http://www.wikidata.org/prop/direct/> SELECT ?var1 ?var1Label WHERE { ?var1 wdt:P31 wde:Q484170 } ",
+    "performance": {
+      "latency_0": 1546.661376953125,
+      "latency_1": 1532.5961112976074,
+      "latency_2": 1526.2165069580078,
+      "mean_latency": 1535.157998402913,
+      "min_latency": 1526.2165069580078,
+      "max_latency": 1546.661376953125,
+      "time_outs": 0
+    }
+  },
+  {
+    "query_id": "http://lsq.aksw.org/lsqQuery-FigsVrzyrKk6xVp6UyTx4LsOoYBcHhmtLlfACUDQoWA",
+    "query_text": "PREFIX xsd: <http://www.w3.org/2001/XMLSchema#> PREFIX wdt: <http://www.wikidata.org/prop/direct/> SELECT   ?var1 WHERE { ?var1 wdt:P580 ?var2 ; wdt:P582 ?var3 FILTER ( ( ?var2 >= \"1926-02-01T00:00:00Z\"^^xsd:dateTime ) && ( ?var2 <= \"1936-02-31T23:59:59Z\"^^xsd:dateTime ) ) FILTER ( ( ?var3 >= \"1936-02-01T00:00:00Z\"^^xsd:dateTime ) && ( ?var3 <= \"1946-02-31T23:59:59Z\"^^xsd:dateTime ) ) } ",
+    "performance": {
+      "latency_0": 1504.3203830718994,
+      "latency_1": 1485.804557800293,
+      "latency_2": 1497.3456859588623,
+      "mean_latency": 1495.8235422770183,
+      "min_latency": 1485.804557800293,
+      "max_latency": 1504.3203830718994,
+      "time_outs": 0
+    }
+  },
+  {
+    "query_id": "http://lsq.aksw.org/lsqQuery-kSs6jjwB_KvAM1Y7pVhhzARXDDivwUrhMm4zsVz32F8",
+    "query_text": "PREFIX wde: <http://www.wikidata.org/entity/> PREFIX wdt: <http://www.wikidata.org/prop/direct/> SELECT ?var1 ?var2 WHERE { ?var1 wdt:P27 wde:Q34 ; wdt:P18 ?var2 } ",
+    "performance": {
+      "latency_0": 2050.3971576690674,
+      "latency_1": 2190.006971359253,
+      "latency_2": 2055.252313613892,
+      "mean_latency": 2098.552147547404,
+      "min_latency": 2050.3971576690674,
+      "max_latency": 2190.006971359253,
+      "time_outs": 0
+    }
+  },
+  {
+    "query_id": "http://lsq.aksw.org/lsqQuery--jdgO9mXp2SMvLUtP3lu2PVY_L8V-9yfRGQ_P2n-Nsk",
+    "query_text": "PREFIX wdt: <http://www.wikidata.org/prop/direct/> SELECT * WHERE { ?var1 wdt:P3230 ?var2 } ",
+    "performance": {
+      "latency_0": 1521.0025310516355,
+      "latency_1": 1506.7689418792725,
+      "latency_2": 1530.6892395019531,
+      "mean_latency": 1519.486904144287,
+      "min_latency": 1506.7689418792725,
+      "max_latency": 1530.6892395019531,
+      "time_outs": 0
+    }
+  },
+  {
+    "query_id": "http://lsq.aksw.org/lsqQuery-NptctFzHo16H_mdHaGCg6lvVCytJql0tThjwBFTYzGk",
+    "query_text": "PREFIX xsd: <http://www.w3.org/2001/XMLSchema#> PREFIX wdt: <http://www.wikidata.org/prop/direct/> SELECT   ?var1 WHERE { ?var1 wdt:P569 ?var2 FILTER ( ( ?var2 >= \"1951-01-01T00:00:00Z\"^^xsd:dateTime ) && ( ?var2 <= \"1951-12-31T23:59:59Z\"^^xsd:dateTime ) ) } ",
+    "performance": {
+      "latency_0": 1716.3078784942627,
+      "latency_1": 1694.2307949066162,
+      "latency_2": 1693.4773921966553,
+      "mean_latency": 1701.3386885325117,
+      "min_latency": 1693.4773921966553,
+      "max_latency": 1716.3078784942627,
+      "time_outs": 0
+    }
+  },
+  {
+    "query_id": "http://lsq.aksw.org/lsqQuery-sroenyuCwVM037Uo1H_NhYdAWMSpA1Yy1B4vYXCpbuA",
+    "query_text": "PREFIX xsd: <http://www.w3.org/2001/XMLSchema#> PREFIX wdt: <http://www.wikidata.org/prop/direct/> SELECT   ?var1 WHERE { ?var1 wdt:P580 ?var2 ; wdt:P582 ?var3 FILTER ( ( ?var2 >= \"1930-02-01T00:00:00Z\"^^xsd:dateTime ) && ( ?var2 <= \"1940-02-31T23:59:59Z\"^^xsd:dateTime ) ) FILTER ( ( ?var3 >= \"1940-02-01T00:00:00Z\"^^xsd:dateTime ) && ( ?var3 <= \"1950-02-31T23:59:59Z\"^^xsd:dateTime ) ) } ",
+    "performance": {
+      "latency_0": 1508.1210136413574,
+      "latency_1": 1466.7868614196775,
+      "latency_2": 1500.5309581756592,
+      "mean_latency": 1491.8129444122314,
+      "min_latency": 1466.7868614196775,
+      "max_latency": 1508.1210136413574,
+      "time_outs": 0
+    }
+  },
+  {
+    "query_id": "http://lsq.aksw.org/lsqQuery-jTW5ly-ZKPtGXHkJglpm7ICF-xBUCJC0UcA3rZH0ZrkzeroOrMore",
+    "query_text": "PREFIX wde: <http://www.wikidata.org/entity/> PREFIX wdt: <http://www.wikidata.org/prop/direct/> SELECT (COUNT(  ?var1) AS ?var2) WHERE { ?var1 (wdt:P279)* wde:Q5 . ?var3 wdt:P31 ?var1 OPTIONAL { ?var1 wdt:P279 ?var4 } } ",
+    "performance": {
+      "latency_0": 1456.3376903533936,
+      "latency_1": 1460.7458114624023,
+      "latency_2": 1457.6616287231443,
+      "mean_latency": 1458.2483768463137,
+      "min_latency": 1456.3376903533936,
+      "max_latency": 1460.7458114624023,
+      "time_outs": 0
+    }
+  },
+  {
+    "query_id": "http://lsq.aksw.org/lsqQuery-tZsLzdVoidGdFOTuGPvEkUp1cYsLmVRBGMXZPhnkh2I",
+    "query_text": "PREFIX xsd: <http://www.w3.org/2001/XMLSchema#> PREFIX wdt: <http://www.wikidata.org/prop/direct/> SELECT   ?var1 WHERE { ?var1 wdt:P569 ?var2 FILTER ( ( ?var2 >= \"1930-01-01T00:00:00Z\"^^xsd:dateTime ) && ( ?var2 <= \"1930-12-31T23:59:59Z\"^^xsd:dateTime ) ) } ",
+    "performance": {
+      "latency_0": 1314.0983581542969,
+      "latency_1": 1310.410737991333,
+      "latency_2": 1313.9867782592771,
+      "mean_latency": 1312.831958134969,
+      "min_latency": 1310.410737991333,
+      "max_latency": 1314.0983581542969,
+      "time_outs": 0
+    }
+  },
+  {
+    "query_id": "http://lsq.aksw.org/lsqQuery-u5hycuHxE7WGGxKL1SFXvdxkIk85wy2TSrUB7EUTIZI",
+    "query_text": "PREFIX xsd: <http://www.w3.org/2001/XMLSchema#> PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#> PREFIX wdt: <http://www.wikidata.org/prop/direct/> SELECT ?var1 ?var2 WHERE { ?var1 wdt:P6 ?var3 OPTIONAL { ?var1 rdfs:label ?var2 FILTER ( lang(?var2) = \"en\" ) } } ",
+    "performance": {
+      "latency_0": 1052.8461933135986,
+      "latency_1": 1092.7987098693848,
+      "latency_2": 1066.1072731018066,
+      "mean_latency": 1070.584058761597,
+      "min_latency": 1052.8461933135986,
+      "max_latency": 1092.7987098693848,
+      "time_outs": 0
+    }
+  },
+  {
+    "query_id": "http://lsq.aksw.org/lsqQuery-PtDygW-JpaHXIOnv7PX7K2Ju3c_uy-tbIo6R1xlY1TAzeroOrMore",
+    "query_text": "PREFIX wde: <http://www.wikidata.org/entity/> SELECT ?var1 WHERE { ?var1 <http://www.wikidata.org/prop/direct/P31>/(<http://www.wikidata.org/prop/direct/P279>)* wde:Q20926517 } ",
+    "performance": {
+      "latency_0": 2064.7177696228027,
+      "latency_1": 2045.3355312347408,
+      "latency_2": 2064.4731521606445,
+      "mean_latency": 2058.175484339396,
+      "min_latency": 2045.3355312347408,
+      "max_latency": 2064.7177696228027,
+      "time_outs": 0
+    }
+  },
+  {
+    "query_id": "http://lsq.aksw.org/lsqQuery-Op_GSDafrsDyO5RtHhsrEn3RzHlslmTxeJ8ce-JuxJU",
+    "query_text": "PREFIX wde: <http://www.wikidata.org/entity/> PREFIX wdt: <http://www.wikidata.org/prop/direct/> SELECT * WHERE { ?var1 wdt:P31 wde:Q8502 ; wdt:P17 wde:Q252 } ",
+    "performance": {
+      "latency_0": 1110.8314990997314,
+      "latency_1": 1105.0128936767578,
+      "latency_2": 1103.6226749420166,
+      "mean_latency": 1106.4890225728352,
+      "min_latency": 1103.6226749420166,
+      "max_latency": 1110.8314990997314,
+      "time_outs": 0
+    }
+  },
+  {
+    "query_id": "http://lsq.aksw.org/lsqQuery-oQpV0vh6PnPS_RIXAWfjlSeP88YCKBlPND-l1TrPMegzeroOrMore",
+    "query_text": "PREFIX wde: <http://www.wikidata.org/entity/> PREFIX wdt: <http://www.wikidata.org/prop/direct/> SELECT   ?var1 ?var1Label ?var2 WHERE { ?var1 wdt:P17 wde:Q213 ; wdt:P625 ?var2 . ?var1 (wdt:P31)*/(wdt:P279)* wde:Q860861 } ",
+    "performance": {
+      "latency_0": 1383.0599784851074,
+      "latency_1": 1368.921995162964,
+      "latency_2": 1411.8475914001465,
+      "mean_latency": 1387.943188349406,
+      "min_latency": 1368.921995162964,
+      "max_latency": 1411.8475914001465,
+      "time_outs": 0
+    }
+  },
+  {
+    "query_id": "http://lsq.aksw.org/982",
+    "query_text": "SELECT * WHERE { ?x1 <http://www.wikidata.org/prop/direct/P106> <http://www.wikidata.org/entity/Q486748> . OPTIONAL { ?x1 <http://www.wikidata.org/prop/direct/P569> ?x2 . } }",
+    "performance": {
+      "latency_0": 1625.9231567382812,
+      "latency_1": 1632.035255432129,
+      "latency_2": 1631.3695907592771,
+      "mean_latency": 1629.7760009765625,
+      "min_latency": 1625.9231567382812,
+      "max_latency": 1632.035255432129,
+      "time_outs": 0
+    }
+  },
+  {
+    "query_id": "http://lsq.aksw.org/lsqQuery-AynwNUp8VFLh575AfwTOIpWbP1VCA1bmV2w9P4NPUs8",
+    "query_text": "PREFIX xsd: <http://www.w3.org/2001/XMLSchema#> PREFIX wdt: <http://www.wikidata.org/prop/direct/> SELECT   ?var1 WHERE { ?var1 wdt:P569 ?var2 FILTER ( ( ?var2 >= \"1960-01-01T00:00:00Z\"^^xsd:dateTime ) && ( ?var2 <= \"1960-12-31T23:59:59Z\"^^xsd:dateTime ) ) } ",
+    "performance": {
+      "latency_0": 1833.323955535889,
+      "latency_1": 1841.80235862732,
+      "latency_2": 1845.8001613616943,
+      "mean_latency": 1840.3088251749675,
+      "min_latency": 1833.323955535889,
+      "max_latency": 1845.8001613616943,
+      "time_outs": 0
+    }
+  },
+  {
+    "query_id": "http://lsq.aksw.org/lsqQuery-U7Gm56Myp8yLYeBGshcyqQDoEke6QuP_8vGXfjEpqi0",
+    "query_text": "PREFIX wdt: <http://www.wikidata.org/prop/direct/> SELECT * WHERE { ?var1 wdt:P1549 ?var2 } ",
+    "performance": {
+      "latency_0": 2090.4407501220703,
+      "latency_1": 2066.7026042938232,
+      "latency_2": 2087.077140808105,
+      "mean_latency": 2081.406831741333,
+      "min_latency": 2066.7026042938232,
+      "max_latency": 2090.4407501220703,
+      "time_outs": 0
+    }
+  },
+  {
+    "query_id": "http://lsq.aksw.org/lsqQuery-tUJSR8XjdLbiNEfsnnyK5zPWueI0anuBD7WaXX8ZuWM",
+    "query_text": "PREFIX xsd: <http://www.w3.org/2001/XMLSchema#> PREFIX wdt: <http://www.wikidata.org/prop/direct/> SELECT   ?var1 WHERE { ?var1 wdt:P569 ?var2 FILTER ( ( ?var2 >= \"1953-01-01T00:00:00Z\"^^xsd:dateTime ) && ( ?var2 <= \"1953-12-31T23:59:59Z\"^^xsd:dateTime ) ) } ",
+    "performance": {
+      "latency_0": 2130.8748722076416,
+      "latency_1": 2096.852779388428,
+      "latency_2": 2118.598222732544,
+      "mean_latency": 2115.4419581095376,
+      "min_latency": 2096.852779388428,
+      "max_latency": 2130.8748722076416,
+      "time_outs": 0
+    }
+  },
+  {
+    "query_id": "http://lsq.aksw.org/lsqQuery-FJAqyWy0GnUun7s9YXyg0ZTRfgZv34iEPcWmGMSpgGUzeroOrMore",
+    "query_text": "PREFIX wde: <http://www.wikidata.org/entity/> PREFIX wdt: <http://www.wikidata.org/prop/direct/> SELECT ?var1 ?var1Label ?var2 ?var3 ?var4 ?var5 ?var6 ?var7 ?var8 WHERE { ?var1 (wdt:P279)* wde:Q202064 . ?var1 wdt:P3917 ?var9 OPTIONAL { ?var1 wdt:P898 ?var2 } OPTIONAL { ?var1 wdt:P279 ?var3 } OPTIONAL { ?var1 wdt:P3917 ?var4 } OPTIONAL { ?var1 wdt:P31 ?var5 } OPTIONAL { ?var1 wdt:P1552 ?var6 } OPTIONAL { ?var1 wdt:P461 ?var7 } OPTIONAL { ?var1 wdt:P460 ?var8 } } ",
+    "performance": {
+      "latency_0": 1721.5254306793213,
+      "latency_1": 1712.4156951904297,
+      "latency_2": 1725.7957458496094,
+      "mean_latency": 1719.91229057312,
+      "min_latency": 1712.4156951904297,
+      "max_latency": 1725.7957458496094,
+      "time_outs": 0
+    }
+  },
+  {
+    "query_id": "http://lsq.aksw.org/additionalWikidata122825",
+    "query_text": "SELECT( COUNT (   ?var1 ) AS ?var2 ) WHERE { ?var3 <http://www.wikidata.org/prop/direct/P698> ?var1 . } ",
+    "performance": {
+      "latency_0": 1299.708604812622,
+      "latency_1": 1156.696081161499,
+      "latency_2": 1138.9875411987305,
+      "mean_latency": 1198.464075724284,
+      "min_latency": 1138.9875411987305,
+      "max_latency": 1299.708604812622,
+      "time_outs": 0
+    }
+  },
+  {
+    "query_id": "http://lsq.aksw.org/additionalWikidata112831zeroOrMore",
+    "query_text": "SELECT   ?var1 WHERE { ?var1 <http://www.wikidata.org/prop/direct/P361> <http://www.wikidata.org/entity/Q27966197> . ?var1 ( <http://www.wikidata.org/prop/direct/P31> / <http://www.wikidata.org/prop/direct/P279> *) <http://www.wikidata.org/entity/Q43229> . } ",
+    "performance": {
+      "latency_0": 1482.3665618896484,
+      "latency_1": 1471.2183475494385,
+      "latency_2": 1569.117546081543,
+      "mean_latency": 1507.5674851735432,
+      "min_latency": 1471.2183475494385,
+      "max_latency": 1569.117546081543,
+      "time_outs": 0
+    }
+  },
+  {
+    "query_id": "http://lsq.aksw.org/lsqQuery-Ws06ZyjjKFi_ucrJ8WIc5X8WS5GQ6ygPTgp-gmpwu0UzeroOrMore",
+    "query_text": "PREFIX xsd: <http://www.w3.org/2001/XMLSchema#> PREFIX wde: <http://www.wikidata.org/entity/> PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#> PREFIX wdt: <http://www.wikidata.org/prop/direct/> SELECT ?var1 ?var2 ?var2Label ?var3Label ?var4 WHERE { ?var1 wdt:P31/(wdt:P279)* wde:Q838948 . ?var1 wdt:P608 wde:Q20980830 ; wdt:P170 ?var2 . ?var2 wdt:P19 ?var3 . ?var3 wdt:P625 ?var4 OPTIONAL { ?var2 rdfs:label ?var5 FILTER ( lang(?var5) = \"en\" ) } OPTIONAL { ?var2 rdfs:label ?var6 FILTER ( lang(?var6) = \"es\" ) } OPTIONAL { ?var2 rdfs:label ?var7 FILTER ( lang(?var7) = \"fr\" ) } BIND(str(coalesce(?var7, ?var6, ?var5, strafter(str(?var2), \"string1\"))) AS ?var2Label) OPTIONAL { ?var3 rdfs:label ?var8 FILTER ( lang(?var8) = \"en\" ) } OPTIONAL { ?var3 rdfs:label ?var9 FILTER ( lang(?var9) = \"es\" ) } OPTIONAL { ?var3 rdfs:label ?var10 FILTER ( lang(?var10) = \"fr\" ) } BIND(str(coalesce(?var10, ?var9, ?var8, strafter(str(?var3), \"string1\"))) AS ?var3Label) } ",
+    "performance": {
+      "latency_0": 1243.955135345459,
+      "latency_1": 1134.817600250244,
+      "latency_2": 1277.543306350708,
+      "mean_latency": 1218.772013982137,
+      "min_latency": 1134.817600250244,
+      "max_latency": 1277.543306350708,
+      "time_outs": 0
+    }
+  },
+  {
+    "query_id": "http://lsq.aksw.org/lsqQuery-J_SySkC2n2msTJzMqurHVKpKa8sSQzFz_q5vZPzCg2M",
+    "query_text": "PREFIX xsd: <http://www.w3.org/2001/XMLSchema#> PREFIX wde: <http://www.wikidata.org/entity/> PREFIX wdt: <http://www.wikidata.org/prop/direct/> SELECT * WHERE { ?var1 wdt:P31 wde:Q5 ; wdt:P345 ?var2 FILTER ( str(?var2) = \"nm1646059\" ) } ",
+    "performance": {
+      "latency_0": 1523.7793922424316,
+      "latency_1": 1541.922092437744,
+      "latency_2": 1621.6154098510742,
+      "mean_latency": 1562.43896484375,
+      "min_latency": 1523.7793922424316,
+      "max_latency": 1621.6154098510742,
+      "time_outs": 0
+    }
+  },
+  {
+    "query_id": "http://lsq.aksw.org/214",
+    "query_text": "SELECT * WHERE { ?x1 <http://www.wikidata.org/prop/direct/P3265> ?x2 . }",
+    "performance": {
+      "latency_0": 1521.7838287353516,
+      "latency_1": 1505.0251483917236,
+      "latency_2": 1529.7493934631348,
+      "mean_latency": 1518.8527901967366,
+      "min_latency": 1505.0251483917236,
+      "max_latency": 1529.7493934631348,
+      "time_outs": 0
+    }
+  },
+  {
+    "query_id": "http://lsq.aksw.org/lsqQuery-h5Scn_aF9A5gj5ZqNAleLYAvO1Ka73ocbRB1IR1ZHQE",
+    "query_text": "PREFIX xsd: <http://www.w3.org/2001/XMLSchema#> PREFIX wdt: <http://www.wikidata.org/prop/direct/> SELECT   ?var1 WHERE { ?var1 wdt:P580 ?var2 ; wdt:P582 ?var3 FILTER ( ( ?var2 >= \"1994-01-01T00:00:00Z\"^^xsd:dateTime ) && ( ?var2 <= \"2004-12-31T23:59:59Z\"^^xsd:dateTime ) ) FILTER ( ( ?var3 >= \"2004-01-01T00:00:00Z\"^^xsd:dateTime ) && ( ?var3 <= \"2014-12-31T23:59:59Z\"^^xsd:dateTime ) ) } ",
+    "performance": {
+      "latency_0": 1129.6610832214355,
+      "latency_1": 1124.5651245117188,
+      "latency_2": 1131.0193538665771,
+      "mean_latency": 1128.4151871999104,
+      "min_latency": 1124.5651245117188,
+      "max_latency": 1131.0193538665771,
+      "time_outs": 0
+    }
+  },
+  {
+    "query_id": "http://lsq.aksw.org/lsqQuery-n5UFrDh6Cr9mAfk2XqlH_oEMwYl-5_WBG1q9Wnwah90",
+    "query_text": "PREFIX wdt: <http://www.wikidata.org/prop/direct/> SELECT * WHERE { ?var1 wdt:P50 ?var1 } ",
+    "performance": {
+      "latency_0": 1115.8583164215088,
+      "latency_1": 1096.4269638061523,
+      "latency_2": 1099.1361141204834,
+      "mean_latency": 1103.8071314493816,
+      "min_latency": 1096.4269638061523,
+      "max_latency": 1115.8583164215088,
+      "time_outs": 0
+    }
+  },
+  {
+    "query_id": "http://lsq.aksw.org/lsqQuery-QYWjhsfSapKoWBLoowRd2-fHEtvvAwGCt9LPf_wj_y4",
+    "query_text": "PREFIX wde: <http://www.wikidata.org/entity/> PREFIX wdt: <http://www.wikidata.org/prop/direct/> SELECT ?var1 ?var1Label WHERE { ?var1 wdt:P27 wde:Q668 ; wdt:P21 wde:Q6581097 } ",
+    "performance": {
+      "latency_0": 1931.834697723389,
+      "latency_1": 1938.4052753448489,
+      "latency_2": 1915.7729148864744,
+      "mean_latency": 1928.6709626515703,
+      "min_latency": 1915.7729148864744,
+      "max_latency": 1938.4052753448489,
+      "time_outs": 0
+    }
+  },
+  {
+    "query_id": "http://lsq.aksw.org/lsqQuery-piz8WtuygFp4kqvB2bmD04CK3_nzM9yN8fEhR7E6h7I",
+    "query_text": "PREFIX xsd: <http://www.w3.org/2001/XMLSchema#> PREFIX wdt: <http://www.wikidata.org/prop/direct/> SELECT   ?var1 WHERE { ?var1 wdt:P569 ?var2 FILTER ( ( ?var2 >= \"1966-01-01T00:00:00Z\"^^xsd:dateTime ) && ( ?var2 <= \"1966-12-31T23:59:59Z\"^^xsd:dateTime ) ) } ",
+    "performance": {
+      "latency_0": 1659.5609188079834,
+      "latency_1": 1667.1569347381592,
+      "latency_2": 1661.783218383789,
+      "mean_latency": 1662.8336906433103,
+      "min_latency": 1659.5609188079834,
+      "max_latency": 1667.1569347381592,
+      "time_outs": 0
+    }
+  },
+  {
+    "query_id": "http://lsq.aksw.org/lsqQuery-bn4n6giT7hknd9o2qAfjl4-s9gf8lgOejfRAWZQPbNE",
+    "query_text": "PREFIX wde: <http://www.wikidata.org/entity/> PREFIX wdt: <http://www.wikidata.org/prop/direct/> SELECT ?var1 ?var2 ?var3 WHERE { ?var1 wdt:P31 wde:Q5398426 ; wdt:P345 ?var3 OPTIONAL { ?var1 wdt:P1411 ?var2 } OPTIONAL { ?var1 wdt:P166 ?var4 } FILTER ( bound(?var4) || bound(?var2) ) } ",
+    "performance": {
+      "latency_0": 1894.8287963867188,
+      "latency_1": 1969.14291381836,
+      "latency_2": 1924.0243434906008,
+      "mean_latency": 1929.33201789856,
+      "min_latency": 1894.8287963867188,
+      "max_latency": 1969.14291381836,
+      "time_outs": 0
+    }
+  },
+  {
+    "query_id": "http://lsq.aksw.org/lsqQuery-O84NSo986MNX2aCyH69cZHH2PQ2FccHh-YBAEwpDaS0",
+    "query_text": "PREFIX wde: <http://www.wikidata.org/entity/> PREFIX wdt: <http://www.wikidata.org/prop/direct/> SELECT ?var1 ?var2Label WHERE { ?var1 wdt:P31/(wdt:P279)* wde:Q16970 . ?var1 wdt:P17 wde:Q145 } ",
+    "performance": {
+      "latency_0": 1317.3811435699463,
+      "latency_1": 1330.481767654419,
+      "latency_2": 1332.2789669036863,
+      "mean_latency": 1326.713959376017,
+      "min_latency": 1317.3811435699463,
+      "max_latency": 1332.2789669036863,
+      "time_outs": 0
+    }
+  },
+  {
+    "query_id": "http://lsq.aksw.org/lsqQuery-giCj14VSyU1VQj0ANnp6cNI_AwOcwK1dtL_5JUCdB0Y",
+    "query_text": "PREFIX wde: <http://www.wikidata.org/entity/> PREFIX wdt: <http://www.wikidata.org/prop/direct/> SELECT ?var1 ?var2 WHERE { ?var1 wdt:P31 wde:Q5 ; wdt:P1969 ?var2 } ",
+    "performance": {
+      "latency_0": 1401.932954788208,
+      "latency_1": 1412.365436553955,
+      "latency_2": 1422.6598739624023,
+      "mean_latency": 1412.3194217681885,
+      "min_latency": 1401.932954788208,
+      "max_latency": 1422.6598739624023,
+      "time_outs": 0
+    }
+  },
+  {
+    "query_id": "http://lsq.aksw.org/lsqQuery-NQCUCA8pCjHbmCdgnC4Yjy_K1qxvWs3PR8r9oCYaISQ",
+    "query_text": "PREFIX wde: <http://www.wikidata.org/entity/> PREFIX wdt: <http://www.wikidata.org/prop/direct/> SELECT   ?var1 ?var2 ?var3 WHERE { ?var1 wdt:P31/(wdt:P279)* wde:Q515 OPTIONAL { ?var1 wdt:P2786 ?var2 } OPTIONAL { ?var1 wdt:P238 ?var3 } } ",
+    "performance": {
+      "latency_0": 1492.7668571472168,
+      "latency_1": 1501.0409355163574,
+      "latency_2": 1507.3418617248535,
+      "mean_latency": 1500.3832181294758,
+      "min_latency": 1492.7668571472168,
+      "max_latency": 1507.3418617248535,
+      "time_outs": 0
+    }
+  },
+  {
+    "query_id": "http://lsq.aksw.org/lsqQuery-WenMbOTdmb6XQZ7ZGPHLKyUnyufV1PyRuDAhsfv2IPkmanual_process",
+    "query_text": "SELECT ?var1 ?var2 ?var3 WHERE { ?var4 (<http://www.wikidata.org/prop/direct/P279>)+/<http://www.wikidata.org/prop/direct/P31> <http://www.wikidata.org/entity/Q486972> . ?var4 <http://www.wikidata.org/prop/direct/P1448> ?var1 ; <http://www.wikidata.org/prop/direct/P1566> ?var2 OPTIONAL { ?var4 <http://www.wikidata.org/prop/direct/P2452> ?var3 } }",
+    "performance": {
+      "latency_0": 1225.3167629241943,
+      "latency_1": 1257.2050094604492,
+      "latency_2": 1214.163303375244,
+      "mean_latency": 1232.2283585866292,
+      "min_latency": 1214.163303375244,
+      "max_latency": 1257.2050094604492,
+      "time_outs": 0
+    }
+  },
+  {
+    "query_id": "http://lsq.aksw.org/lsqQuery-J2CoIVCpS31wzNeZKVavZ3ueB3VLPGwuA9AT7OzLcm8",
+    "query_text": "PREFIX xsd: <http://www.w3.org/2001/XMLSchema#> PREFIX wdt: <http://www.wikidata.org/prop/direct/> SELECT   ?var1 WHERE { ?var1 wdt:P580 ?var2 ; wdt:P582 ?var3 FILTER ( ( ?var2 >= \"1941-11-01T00:00:00Z\"^^xsd:dateTime ) && ( ?var2 <= \"1951-11-31T23:59:59Z\"^^xsd:dateTime ) ) FILTER ( ( ?var3 >= \"1951-11-01T00:00:00Z\"^^xsd:dateTime ) && ( ?var3 <= \"1961-11-31T23:59:59Z\"^^xsd:dateTime ) ) } ",
+    "performance": {
+      "latency_0": 1484.7755432128906,
+      "latency_1": 1442.3527717590332,
+      "latency_2": 1474.5683670043943,
+      "mean_latency": 1467.2322273254397,
+      "min_latency": 1442.3527717590332,
+      "max_latency": 1484.7755432128906,
+      "time_outs": 0
+    }
+  },
+  {
+    "query_id": "http://lsq.aksw.org/729",
+    "query_text": "SELECT * WHERE { ?x1 <http://www.wikidata.org/prop/direct/P21> <http://www.wikidata.org/entity/Q6581072> . ?x1 <http://www.wikidata.org/prop/direct/P27> <http://www.wikidata.org/entity/Q16> . ?x1 <http://www.wikidata.org/prop/direct/P569> ?x2 . }",
+    "performance": {
+      "latency_0": 1289.3023490905762,
+      "latency_1": 1279.44016456604,
+      "latency_2": 1300.7447719573977,
+      "mean_latency": 1289.8290952046711,
+      "min_latency": 1279.44016456604,
+      "max_latency": 1300.7447719573977,
+      "time_outs": 0
+    }
+  },
+  {
+    "query_id": "http://lsq.aksw.org/lsqQuery-TfB606nGAGnCeh8qw8L-KC1DcmddhJD4UrZJ5bKOIW0",
+    "query_text": "PREFIX wde: <http://www.wikidata.org/entity/> PREFIX wdt: <http://www.wikidata.org/prop/direct/> SELECT   ?var1 ?var2 WHERE { ?var1 wdt:P1566 ?var2 ; wdt:P17 wde:Q805 } ",
+    "performance": {
+      "latency_0": 1660.7191562652588,
+      "latency_1": 1652.4114608764648,
+      "latency_2": 1664.28542137146,
+      "mean_latency": 1659.1386795043943,
+      "min_latency": 1652.4114608764648,
+      "max_latency": 1664.28542137146,
+      "time_outs": 0
+    }
+  },
+  {
+    "query_id": "http://lsq.aksw.org/lsqQuery--rt21rfuP8IraW53k5mH7tUTJyvGeKY1nBM_GbM3rEM",
+    "query_text": "PREFIX wde: <http://www.wikidata.org/entity/> PREFIX wdt: <http://www.wikidata.org/prop/direct/> SELECT ?var1 ?var1Label ?var2 ?var3Label WHERE { ?var1 wdt:P31 wde:Q476028 OPTIONAL { ?var1 wdt:P1448 ?var2 } OPTIONAL { ?var1 wdt:P2561 ?var4 } } ",
+    "performance": {
+      "latency_0": 1505.3987503051758,
+      "latency_1": 1505.598783493042,
+      "latency_2": 1517.7655220031738,
+      "mean_latency": 1509.5876852671306,
+      "min_latency": 1505.3987503051758,
+      "max_latency": 1517.7655220031738,
+      "time_outs": 0
+    }
+  },
+  {
+    "query_id": "http://lsq.aksw.org/lsqQuery-DzkyYtk3hKLQxbqiasaSQpMiNbTB6WGF3MBoBPLwNTA",
+    "query_text": "PREFIX xsd: <http://www.w3.org/2001/XMLSchema#> PREFIX wdt: <http://www.wikidata.org/prop/direct/> SELECT   ?var1 WHERE { ?var1 wdt:P569 ?var2 FILTER ( ( ?var2 >= \"1986-01-01T00:00:00Z\"^^xsd:dateTime ) && ( ?var2 <= \"1986-12-31T23:59:59Z\"^^xsd:dateTime ) ) } ",
+    "performance": {
+      "latency_0": 1529.9932956695557,
+      "latency_1": 1507.724046707153,
+      "latency_2": 1534.3842506408691,
+      "mean_latency": 1524.0338643391926,
+      "min_latency": 1507.724046707153,
+      "max_latency": 1534.3842506408691,
+      "time_outs": 0
+    }
+  },
+  {
+    "query_id": "http://lsq.aksw.org/lsqQuery-GtgkZ7FqHuHZX1_QhG7JpqhMupSqEUIHd3sbxt4rf7Q",
+    "query_text": "PREFIX wde: <http://www.wikidata.org/entity/> SELECT ?var1 ?var1Label WHERE { ?var1 ?var2 wde:Q1726 } ",
+    "performance": {
+      "latency_0": 1515.0542259216309,
+      "latency_1": 1493.0615425109863,
+      "latency_2": 1502.0639896392822,
+      "mean_latency": 1503.393252690633,
+      "min_latency": 1493.0615425109863,
+      "max_latency": 1515.0542259216309,
+      "time_outs": 0
+    }
+  },
+  {
+    "query_id": "http://lsq.aksw.org/lsqQuery-G9uH_pozfGgKjSpDadfjv1yYS1E4dUdj577gyynFPrY",
+    "query_text": "PREFIX xsd: <http://www.w3.org/2001/XMLSchema#> PREFIX wdt: <http://www.wikidata.org/prop/direct/> SELECT   ?var1 WHERE { ?var1 wdt:P580 ?var2 ; wdt:P582 ?var3 FILTER ( ( ?var2 >= \"1900-02-01T00:00:00Z\"^^xsd:dateTime ) && ( ?var2 <= \"1910-02-31T23:59:59Z\"^^xsd:dateTime ) ) FILTER ( ( ?var3 >= \"1910-02-01T00:00:00Z\"^^xsd:dateTime ) && ( ?var3 <= \"1920-02-31T23:59:59Z\"^^xsd:dateTime ) ) } ",
+    "performance": {
+      "latency_0": 1532.7425003051758,
+      "latency_1": 1514.8849487304688,
+      "latency_2": 1510.4284286499023,
+      "mean_latency": 1519.3519592285156,
+      "min_latency": 1510.4284286499023,
+      "max_latency": 1532.7425003051758,
+      "time_outs": 0
+    }
+  },
+  {
+    "query_id": "http://lsq.aksw.org/lsqQuery-8mNVen2oPvfGx2LmCnqrG9oXf3uAVAOWVSjoYBKsx90",
+    "query_text": "PREFIX xsd: <http://www.w3.org/2001/XMLSchema#> PREFIX wde: <http://www.wikidata.org/entity/> PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#> PREFIX wdt: <http://www.wikidata.org/prop/direct/> SELECT * WHERE { ?var1 wdt:P2428 ?var2 ; wdt:P31 wde:Q5 OPTIONAL { ?var1 rdfs:label ?var3 FILTER ( lang(?var3) = \"en\" ) } OPTIONAL { ?var1 wdt:P214 ?var4 } OPTIONAL { ?var1 wdt:P227 ?var5 } OPTIONAL { ?var1 wdt:P496 ?var6 } } ",
+    "performance": {
+      "latency_0": 1700.6208896636963,
+      "latency_1": 1795.0124740600586,
+      "latency_2": 1675.4968166351318,
+      "mean_latency": 1723.710060119629,
+      "min_latency": 1675.4968166351318,
+      "max_latency": 1795.0124740600586,
+      "time_outs": 0
+    }
+  },
+  {
+    "query_id": "http://lsq.aksw.org/lsqQuery-SODV1J6oYdfOzy1nSW-KdfjXxc1Mn63AtPn-PStYvpQ",
+    "query_text": "PREFIX xsd: <http://www.w3.org/2001/XMLSchema#> PREFIX wde: <http://www.wikidata.org/entity/> PREFIX wdt: <http://www.wikidata.org/prop/direct/> SELECT ?var1 ?var2 WHERE { ?var1 wdt:P31 wde:Q5 ; wdt:P570 ?var2 FILTER ( ?var2 < \"2001-01-01T00:00:00Z\"^^xsd:dateTime ) FILTER ( ?var2 > \"2000-01-01T00:00:00Z\"^^xsd:dateTime ) } ",
+    "performance": {
+      "latency_0": 1177.1626472473145,
+      "latency_1": 1182.621717453003,
+      "latency_2": 1189.98384475708,
+      "mean_latency": 1183.2560698191326,
+      "min_latency": 1177.1626472473145,
+      "max_latency": 1189.98384475708,
+      "time_outs": 0
+    }
+  },
+  {
+    "query_id": "http://lsq.aksw.org/lsqQuery-ZSz4jZBXMH3f7TcKlyE1AwN3jwqdEV-LeqqJrIkvkW8",
+    "query_text": "PREFIX wde: <http://www.wikidata.org/entity/> PREFIX wdt: <http://www.wikidata.org/prop/direct/> SELECT (COUNT(  ?var1) AS ?var2) WHERE { ?var3 wdt:P373 ?var1 ; wdt:P31 wde:Q4167836 . ?var4 wdt:P373 ?var1 FILTER ( ?var3 != ?var4 ) } ",
+    "performance": {
+      "latency_0": 1067.2571659088137,
+      "latency_1": 1094.3100452423096,
+      "latency_2": 1218.4579372406006,
+      "mean_latency": 1126.675049463908,
+      "min_latency": 1067.2571659088137,
+      "max_latency": 1218.4579372406006,
+      "time_outs": 0
+    }
+  },
+  {
+    "query_id": "http://lsq.aksw.org/additionalWikidata122829",
+    "query_text": "SELECT( COUNT (   ?var1 ) AS ?var2 ) WHERE { ?var3 <http://www.wikidata.org/prop/direct/P577> ?var1 . } ",
+    "performance": {
+      "latency_0": 1647.660493850708,
+      "latency_1": 1703.7978172302246,
+      "latency_2": 1633.791208267212,
+      "mean_latency": 1661.7498397827148,
+      "min_latency": 1633.791208267212,
+      "max_latency": 1703.7978172302246,
+      "time_outs": 0
+    }
+  },
+  {
+    "query_id": "http://lsq.aksw.org/lsqQuery-aNPl3cxr4h-PFYI5bg8fPBVbQfhwgSWv_dQ8lIrFawg",
+    "query_text": "PREFIX xsd: <http://www.w3.org/2001/XMLSchema#> PREFIX wde: <http://www.wikidata.org/entity/> PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#> PREFIX wdt: <http://www.wikidata.org/prop/direct/> SELECT ?var1 ?var2 ?var3 ?var4 ?var5 ?var6 ?var7 ?var8 ?var9 ?var10 ?var11 ?var12 ?var13 ?var14 ?var15 WHERE { ?var1 wdt:P31 wde:Q46970 ; wdt:P229 ?var2 OPTIONAL { ?var1 wdt:P230 ?var3 } OPTIONAL { ?var1 rdfs:label ?var4 } OPTIONAL { ?var1 wdt:P114 ?var16 . ?var16 rdfs:label ?var9 FILTER ( lang(?var9) = \"en\" ) } OPTIONAL { ?var1 wdt:P576 ?var6 } OPTIONAL { ?var1 wdt:P2032 ?var7 } OPTIONAL { ?var1 wdt:P18 ?var8 } OPTIONAL { ?var1 wdt:P17 ?var17 . ?var17 wdt:P297 ?var10 } OPTIONAL { ?var1 wdt:P154 ?var11 } OPTIONAL { ?var1 wdt:P571 ?var12 } OPTIONAL { ?var1 wdt:P127 ?var18 . ?var18 wdt:P229 ?var13 } OPTIONAL { ?var1 wdt:P856 ?var14 } OPTIONAL { ?var1 wdt:P113 ?var19 . ?var19 wdt:P238 ?var15 } OPTIONAL { ?var1 wdt:P2317 ?var5 } } ",
+    "performance": {
+      "latency_0": 1721.808910369873,
+      "latency_1": 1731.4105033874512,
+      "latency_2": 1728.9762496948242,
+      "mean_latency": 1727.3985544840496,
+      "min_latency": 1721.808910369873,
+      "max_latency": 1731.4105033874512,
+      "time_outs": 0
+    }
+  },
+  {
+    "query_id": "http://lsq.aksw.org/lsqQuery-5LYYu3WzpHCboYU-waMYEKMwjF8z3aMuPhvaagIbR7s",
+    "query_text": "PREFIX wdt: <http://www.wikidata.org/prop/direct/> SELECT * WHERE { ?var1 wdt:P1325 ?var2 } ",
+    "performance": {
+      "latency_0": 1898.728847503662,
+      "latency_1": 1899.3594646453853,
+      "latency_2": 1897.266387939453,
+      "mean_latency": 1898.451566696167,
+      "min_latency": 1897.266387939453,
+      "max_latency": 1899.3594646453853,
+      "time_outs": 0
+    }
+  },
+  {
+    "query_id": "http://lsq.aksw.org/lsqQuery-_S1xwHI9Tmk59hogSDlB5p8ZmQoNQB4V3SOkeduDlVkzeroOrMore",
+    "query_text": "PREFIX wde: <http://www.wikidata.org/entity/> SELECT   ?var1Label WHERE { ?var1 <http://www.wikidata.org/prop/direct/P31>/(<http://www.wikidata.org/prop/direct/P279>)* wde:Q8148 } ",
+    "performance": {
+      "latency_0": 1317.9948329925537,
+      "latency_1": 1286.0581874847412,
+      "latency_2": 1342.6871299743652,
+      "mean_latency": 1315.5800501505537,
+      "min_latency": 1286.0581874847412,
+      "max_latency": 1342.6871299743652,
+      "time_outs": 0
+    }
+  },
+  {
+    "query_id": "http://lsq.aksw.org/139",
+    "query_text": "SELECT * WHERE { ?x1 <http://www.wikidata.org/prop/direct/P31> <http://www.wikidata.org/entity/Q12308941> . }",
+    "performance": {
+      "latency_0": 1437.5910758972168,
+      "latency_1": 1428.1973838806152,
+      "latency_2": 1446.1932182312012,
+      "mean_latency": 1437.327226003011,
+      "min_latency": 1428.1973838806152,
+      "max_latency": 1446.1932182312012,
+      "time_outs": 0
+    }
+  },
+  {
+    "query_id": "http://lsq.aksw.org/lsqQuery-8HIpBQ3U4NJm3KUvTTE1bCokcc2mUyyOscr0hXtyMnw",
+    "query_text": "PREFIX wde: <http://www.wikidata.org/entity/> PREFIX wdt: <http://www.wikidata.org/prop/direct/> SELECT ?var1 ?var1Label WHERE { ?var1 wdt:P31 wde:Q7889 } ",
+    "performance": {
+      "latency_0": 1784.9185466766355,
+      "latency_1": 1764.4829750061035,
+      "latency_2": 1767.4055099487305,
+      "mean_latency": 1772.2690105438232,
+      "min_latency": 1764.4829750061035,
+      "max_latency": 1784.9185466766355,
+      "time_outs": 0
+    }
+  },
+  {
+    "query_id": "http://lsq.aksw.org/905",
+    "query_text": "SELECT * WHERE { ?x1 <http://www.wikidata.org/prop/direct/P31> <http://www.wikidata.org/entity/Q891723> . ?x1 <http://www.wikidata.org/prop/direct/P452> ?x2 . }",
+    "performance": {
+      "latency_0": 1468.9486026763916,
+      "latency_1": 1451.2641429901123,
+      "latency_2": 1525.1617431640625,
+      "mean_latency": 1481.7914962768557,
+      "min_latency": 1451.2641429901123,
+      "max_latency": 1525.1617431640625,
+      "time_outs": 0
+    }
+  },
+  {
+    "query_id": "http://lsq.aksw.org/lsqQuery-aq0IyhTYN6HDoLFZNxiWBDwi3U4pBIbC-ZZ9ErWQE7Q",
+    "query_text": "PREFIX xsd: <http://www.w3.org/2001/XMLSchema#> PREFIX wdt: <http://www.wikidata.org/prop/direct/> SELECT   ?var1 WHERE { ?var1 wdt:P569 ?var2 FILTER ( ( ?var2 >= \"1992-01-01T00:00:00Z\"^^xsd:dateTime ) && ( ?var2 <= \"1992-12-31T23:59:59Z\"^^xsd:dateTime ) ) } ",
+    "performance": {
+      "latency_0": 1362.7369403839111,
+      "latency_1": 1347.8641510009766,
+      "latency_2": 1365.3011322021484,
+      "mean_latency": 1358.634074529012,
+      "min_latency": 1347.8641510009766,
+      "max_latency": 1365.3011322021484,
+      "time_outs": 0
+    }
+  },
+  {
+    "query_id": "http://lsq.aksw.org/579",
+    "query_text": "SELECT * WHERE { ?x1 <http://www.wikidata.org/prop/direct/P1741> ?x2 . ?x1 <http://www.wikidata.org/prop/direct/P742> ?x3 . }",
+    "performance": {
+      "latency_0": 1149.8818397521973,
+      "latency_1": 1223.3986854553225,
+      "latency_2": 1121.8345165252686,
+      "mean_latency": 1165.0383472442627,
+      "min_latency": 1121.8345165252686,
+      "max_latency": 1223.3986854553225,
+      "time_outs": 0
+    }
+  },
+  {
+    "query_id": "http://lsq.aksw.org/lsqQuery-Y2Ca67FE5fpUJAbOBsdYnJr3zjqSLSWv9rnVGRz0Xsc",
+    "query_text": "PREFIX wde: <http://www.wikidata.org/entity/> PREFIX wdt: <http://www.wikidata.org/prop/direct/> SELECT   ?var1 ?var1Label WHERE { ?var1 wdt:P31 wde:Q16970 . ?var1 (wdt:P131)* wde:Q213 } ",
+    "performance": {
+      "latency_0": 1940.5755996704104,
+      "latency_1": 2025.373935699463,
+      "latency_2": 1987.631559371948,
+      "mean_latency": 1984.5270315806072,
+      "min_latency": 1940.5755996704104,
+      "max_latency": 2025.373935699463,
+      "time_outs": 0
+    }
+  },
+  {
+    "query_id": "http://lsq.aksw.org/lsqQuery-wgCsjEFpctKNcqPxihMMXEtGg9tX9qPgnGmfUZ1eaf8",
+    "query_text": "PREFIX xsd: <http://www.w3.org/2001/XMLSchema#> PREFIX wdt: <http://www.wikidata.org/prop/direct/> SELECT   ?var1 WHERE { ?var1 wdt:P569 ?var2 FILTER ( ( ?var2 >= \"1943-01-01T00:00:00Z\"^^xsd:dateTime ) && ( ?var2 <= \"1943-12-31T23:59:59Z\"^^xsd:dateTime ) ) } ",
+    "performance": {
+      "latency_0": 1501.8656253814695,
+      "latency_1": 1521.001577377319,
+      "latency_2": 1518.5542106628418,
+      "mean_latency": 1513.8071378072102,
+      "min_latency": 1501.8656253814695,
+      "max_latency": 1521.001577377319,
+      "time_outs": 0
+    }
+  },
+  {
+    "query_id": "http://lsq.aksw.org/lsqQuery-DV-2bC3BTopYSm0H5j4YGXl3P8KrhC-OBF45D5K_Buw",
+    "query_text": "PREFIX wde: <http://www.wikidata.org/entity/> SELECT ?var1 WHERE { ?var1 <http://www.wikidata.org/prop/direct/P31>/(<http://www.wikidata.org/prop/direct/P279>)* wde:Q1329623 } ",
+    "performance": {
+      "latency_0": 1276.134967803955,
+      "latency_1": 1267.3630714416504,
+      "latency_2": 1272.0205783843994,
+      "mean_latency": 1271.8395392100017,
+      "min_latency": 1267.3630714416504,
+      "max_latency": 1276.134967803955,
+      "time_outs": 0
+    }
+  },
+  {
+    "query_id": "http://lsq.aksw.org/lsqQuery-ohdLRlY5BxIeAQZUlSD2bSokUDXEfe0AkCKiHvPit3Q",
+    "query_text": "PREFIX wde: <http://www.wikidata.org/entity/> PREFIX wdt: <http://www.wikidata.org/prop/direct/> SELECT ?var1 ?var1Label WHERE { ?var1 wdt:P31 wde:Q4022 ; wdt:P17 wde:Q30 } ",
+    "performance": {
+      "latency_0": 1855.0117015838623,
+      "latency_1": 1841.5143489837649,
+      "latency_2": 1830.1341533660889,
+      "mean_latency": 1842.2200679779053,
+      "min_latency": 1830.1341533660889,
+      "max_latency": 1855.0117015838623,
+      "time_outs": 0
+    }
+  },
+  {
+    "query_id": "http://lsq.aksw.org/lsqQuery-kmiaFVSE4flWniQcCHTROwnti8hT8RjkmlsBqqGUFnY",
+    "query_text": "PREFIX wde: <http://www.wikidata.org/entity/> PREFIX wdt: <http://www.wikidata.org/prop/direct/> SELECT ?var1 ?var2 WHERE { ?var1 wdt:P31 wde:Q5 ; wdt:P27 wde:Q252 } ",
+    "performance": {
+      "latency_0": 1076.5151977539062,
+      "latency_1": 1058.5875511169434,
+      "latency_2": 1093.451976776123,
+      "mean_latency": 1076.184908548991,
+      "min_latency": 1058.5875511169434,
+      "max_latency": 1093.451976776123,
+      "time_outs": 0
+    }
+  },
+  {
+    "query_id": "http://lsq.aksw.org/lsqQuery-blCMN6JWt87K11QHiABADZzpPoqx0jnOqjjjF-D2LP8",
+    "query_text": "PREFIX wde: <http://www.wikidata.org/entity/> SELECT ?var1 WHERE { ?var1 <http://www.wikidata.org/prop/direct/P31>/(<http://www.wikidata.org/prop/direct/P279>)* wde:Q102496 } ",
+    "performance": {
+      "latency_0": 1170.5749034881592,
+      "latency_1": 1160.0828170776367,
+      "latency_2": 1166.20135307312,
+      "mean_latency": 1165.619691212972,
+      "min_latency": 1160.0828170776367,
+      "max_latency": 1170.5749034881592,
+      "time_outs": 0
+    }
+  },
+  {
+    "query_id": "http://lsq.aksw.org/lsqQuery-OrQb-61YvCTLinTgxge4huy_zovt7frbsa24ZO9XBLY",
+    "query_text": "PREFIX wde: <http://www.wikidata.org/entity/> PREFIX wdt: <http://www.wikidata.org/prop/direct/> SELECT   ?var1 ?var2 WHERE { ?var1 wdt:P351 ?var2 ; wdt:P703 wde:Q15978631 ; wdt:P1057 ?var3 } ",
+    "performance": {
+      "latency_0": 1974.9913215637207,
+      "latency_1": 1986.28568649292,
+      "latency_2": 1987.342119216919,
+      "mean_latency": 1982.87304242452,
+      "min_latency": 1974.9913215637207,
+      "max_latency": 1987.342119216919,
+      "time_outs": 0
+    }
+  },
+  {
+    "query_id": "http://lsq.aksw.org/lsqQuery-77ifxRdLQieDkIBJ3d_cRwxjTkRxSezh1rMGgTjn50c",
+    "query_text": "PREFIX xsd: <http://www.w3.org/2001/XMLSchema#> PREFIX wdt: <http://www.wikidata.org/prop/direct/> SELECT   ?var1 WHERE { ?var1 wdt:P580 ?var2 ; wdt:P582 ?var3 FILTER ( ( ?var2 >= \"1927-04-01T00:00:00Z\"^^xsd:dateTime ) && ( ?var2 <= \"1937-04-31T23:59:59Z\"^^xsd:dateTime ) ) FILTER ( ( ?var3 >= \"1937-04-01T00:00:00Z\"^^xsd:dateTime ) && ( ?var3 <= \"1947-04-31T23:59:59Z\"^^xsd:dateTime ) ) } ",
+    "performance": {
+      "latency_0": 1510.7111930847168,
+      "latency_1": 1464.5745754241943,
+      "latency_2": 1498.4312057495115,
+      "mean_latency": 1491.2389914194744,
+      "min_latency": 1464.5745754241943,
+      "max_latency": 1510.7111930847168,
+      "time_outs": 0
+    }
+  },
+  {
+    "query_id": "http://lsq.aksw.org/lsqQuery-Sr61wgQALkbto-CIgJ8FbyCNZs_iOEukszx2V5_zd2E",
+    "query_text": "PREFIX wde: <http://www.wikidata.org/entity/> SELECT   ?var1 WHERE { ?var1 (<http://www.wikidata.org/prop/direct/P131>)+ wde:Q3083 . ?var1 <http://www.wikidata.org/prop/direct/P31>/(<http://www.wikidata.org/prop/direct/P279>)* wde:Q16970 } ",
+    "performance": {
+      "latency_0": 1175.3156185150146,
+      "latency_1": 1168.672800064087,
+      "latency_2": 1296.3688373565674,
+      "mean_latency": 1213.452418645223,
+      "min_latency": 1168.672800064087,
+      "max_latency": 1296.3688373565674,
+      "time_outs": 0
+    }
+  },
+  {
+    "query_id": "http://lsq.aksw.org/lsqQuery-jmJRiAPJeF8a-ydsJ8NdzFqxNPG6EGlT498dvepQZ9w",
+    "query_text": "PREFIX wdt: <http://www.wikidata.org/prop/direct/> SELECT   * WHERE { ?var1 wdt:P527 ?var2 ; wdt:P527 ?var3 ; wdt:P2410 ?var4 . ?var2 wdt:P1117 ?var5 . ?var3 wdt:P1117 ?var6 } ",
+    "performance": {
+      "latency_0": 1554.286003112793,
+      "latency_1": 1552.3483753204346,
+      "latency_2": 1544.7957515716553,
+      "mean_latency": 1550.4767100016277,
+      "min_latency": 1544.7957515716553,
+      "max_latency": 1554.286003112793,
+      "time_outs": 0
+    }
+  },
+  {
+    "query_id": "http://lsq.aksw.org/lsqQuery-HNCvW76tc1EA8VVtpXk1lqLvyKTMcXFI1tj-iQPGMLk",
+    "query_text": "PREFIX wde: <http://www.wikidata.org/entity/> PREFIX wdt: <http://www.wikidata.org/prop/direct/> SELECT ?var1 WHERE { ?var1 wdt:P31 wde:Q5 ; wdt:P21 wde:Q6581097 ; wdt:P106 wde:Q937857 ; wdt:P569 ?var2 ; wdt:P570 ?var3 ; wdt:P27 ?var4 ; wdt:P19 ?var5 ; wdt:P20 ?var6 ; wdt:P413 ?var7 ; wdt:P1344 ?var8 } ",
+    "performance": {
+      "latency_0": 2103.1394004821777,
+      "latency_1": 2135.859966278076,
+      "latency_2": 2105.839967727661,
+      "mean_latency": 2114.946444829305,
+      "min_latency": 2103.1394004821777,
+      "max_latency": 2135.859966278076,
+      "time_outs": 0
+    }
+  },
+  {
+    "query_id": "http://lsq.aksw.org/additionalWikidata29864",
+    "query_text": "SELECT ?var1 ?var2 ?var3 ?var4 ?var3Label ?var5 WHERE { ?var1 <http://www.wikidata.org/prop/direct/P244> \"n97108433\". OPTIONAL { ?var1 <http://www.wikidata.org/prop/direct/P19> ?var3 . } OPTIONAL { ?var1 <http://www.wikidata.org/prop/direct/P569> ?var2 . } OPTIONAL { ?var3 <http://www.wikidata.org/prop/direct/P625> ?var4 . } OPTIONAL { ?var5 <http://schema.org/about> ?var3 ; <http://schema.org/inLanguage> \"en\". FILTER ( ( ( SUBSTR ( STR ( ?var5 ) ,\"1\"^^<http://www.w3.org/2001/XMLSchema#integer> ,\"25\"^^<http://www.w3.org/2001/XMLSchema#integer> ) = \"string1\" ) ) ) . } } ",
+    "performance": {
+      "latency_0": 2019.6499824523928,
+      "latency_1": 1946.913719177246,
+      "latency_2": 2169.2028045654297,
+      "mean_latency": 2045.2555020650227,
+      "min_latency": 1946.913719177246,
+      "max_latency": 2169.2028045654297,
+      "time_outs": 0
+    }
+  },
+  {
+    "query_id": "http://lsq.aksw.org/lsqQuery-exptejz0p4fKNGJ3rK28rnYDF0DlF5IQnW_t9QleGOw",
+    "query_text": "PREFIX xsd: <http://www.w3.org/2001/XMLSchema#> PREFIX wde: <http://www.wikidata.org/entity/> PREFIX wdt: <http://www.wikidata.org/prop/direct/> SELECT * WHERE { ?var1 wdt:P31 wde:Q40231 ; wdt:P585 ?var2 FILTER ( ?var2 > \"2016-01-01\"^^xsd:date ) ?var1 ?var3 ?var4 } ",
+    "performance": {
+      "latency_0": 1758.1522464752195,
+      "latency_1": 1755.14554977417,
+      "latency_2": 1769.8450088500977,
+      "mean_latency": 1761.047601699829,
+      "min_latency": 1755.14554977417,
+      "max_latency": 1769.8450088500977,
+      "time_outs": 0
+    }
+  },
+  {
+    "query_id": "http://lsq.aksw.org/additionalWikidata67311",
+    "query_text": "SELECT   ?var1Label ?var2 WHERE { ?var3 <http://www.wikidata.org/prop/direct/P17> ?var4 . FILTER ( ( ( ?var4 = <http://www.wikidata.org/entity/Q39> ) || ( ?var4 = <http://www.wikidata.org/entity/Q183> ) ) ) . ?var3 <http://www.wikidata.org/prop/direct/P31> ?var2 . ?var2 <http://www.w3.org/2000/01/rdf-schema#label> ?var1Label . FILTER ( ( CONTAINS ( STR ( ?var1Label ) , \"string1\" ) ) ) . } ",
+    "performance": {
+      "latency_0": 1904.4790267944336,
+      "latency_1": 1806.4310550689693,
+      "latency_2": 1862.6244068145752,
+      "mean_latency": 1857.8448295593264,
+      "min_latency": 1806.4310550689693,
+      "max_latency": 1904.4790267944336,
+      "time_outs": 0
+    }
+  },
+  {
+    "query_id": "http://lsq.aksw.org/lsqQuery-Sh53rzk2UKBXhYmPnSSMhmeP8a46tr3Ap0uBnDpv4Is",
+    "query_text": "PREFIX wdt: <http://www.wikidata.org/prop/direct/> SELECT ?var1 ?var2 WHERE { ?var1 wdt:P461 ?var2 } ",
+    "performance": {
+      "latency_0": 1553.6386966705322,
+      "latency_1": 1531.731367111206,
+      "latency_2": 1585.5364799499512,
+      "mean_latency": 1556.9688479105632,
+      "min_latency": 1531.731367111206,
+      "max_latency": 1585.5364799499512,
+      "time_outs": 0
+    }
+  },
+  {
+    "query_id": "http://lsq.aksw.org/lsqQuery-GlJQDqIDWtV_8kFyCDCSKxfdE2y7cC-AG5ek-0E-2G8zeroOrMore",
+    "query_text": "PREFIX wde: <http://www.wikidata.org/entity/> SELECT ?var1 WHERE { ?var2 <http://www.wikidata.org/prop/direct/P106>/(<http://www.wikidata.org/prop/direct/P279>)* wde:Q4610556 . ?var2 <http://www.wikidata.org/prop/direct/P19>/<http://www.wikidata.org/prop/direct/P625> ?var1 } ",
+    "performance": {
+      "latency_0": 1230.921506881714,
+      "latency_1": 1241.241455078125,
+      "latency_2": 1232.9955101013184,
+      "mean_latency": 1235.0528240203855,
+      "min_latency": 1230.921506881714,
+      "max_latency": 1241.241455078125,
+      "time_outs": 0
+    }
+  },
+  {
+    "query_id": "http://lsq.aksw.org/lsqQuery-G-L-taPe8c0qCoMstGReB9O6hwn6qZGYN50cVfURkOc",
+    "query_text": "PREFIX xsd: <http://www.w3.org/2001/XMLSchema#> PREFIX wdt: <http://www.wikidata.org/prop/direct/> SELECT   ?var1 WHERE { ?var1 wdt:P569 ?var2 FILTER ( ( ?var2 >= \"1968-01-01T00:00:00Z\"^^xsd:dateTime ) && ( ?var2 <= \"1968-12-31T23:59:59Z\"^^xsd:dateTime ) ) } ",
+    "performance": {
+      "latency_0": 1653.9463996887207,
+      "latency_1": 1644.6163654327393,
+      "latency_2": 1646.856069564819,
+      "mean_latency": 1648.4729448954265,
+      "min_latency": 1644.6163654327393,
+      "max_latency": 1653.9463996887207,
+      "time_outs": 0
+    }
+  },
+  {
+    "query_id": "http://lsq.aksw.org/181",
+    "query_text": "SELECT * WHERE { ?x1 <http://www.wikidata.org/prop/direct/P31> <http://www.wikidata.org/entity/Q484170> . }",
+    "performance": {
+      "latency_0": 1593.8358306884766,
+      "latency_1": 1557.5940608978271,
+      "latency_2": 1576.6940116882324,
+      "mean_latency": 1576.041301091512,
+      "min_latency": 1557.5940608978271,
+      "max_latency": 1593.8358306884766,
+      "time_outs": 0
+    }
+  },
+  {
+    "query_id": "http://lsq.aksw.org/lsqQuery-TrkUZ5h6Be1tFGH6ZRilv5jGVW0HGAzNRvXwM0NMo38",
+    "query_text": "PREFIX xsd: <http://www.w3.org/2001/XMLSchema#> PREFIX wdt: <http://www.wikidata.org/prop/direct/> SELECT   ?var1 WHERE { ?var1 wdt:P569 ?var2 FILTER ( ( ?var2 >= \"1970-11-01T00:00:00Z\"^^xsd:dateTime ) && ( ?var2 <= \"1970-11-31T23:59:59Z\"^^xsd:dateTime ) ) } ",
+    "performance": {
+      "latency_0": 1942.6898956298828,
+      "latency_1": 1859.8639965057373,
+      "latency_2": 1922.722339630127,
+      "mean_latency": 1908.4254105885825,
+      "min_latency": 1859.8639965057373,
+      "max_latency": 1942.6898956298828,
+      "time_outs": 0
+    }
+  },
+  {
+    "query_id": "http://lsq.aksw.org/lsqQuery-0lcQIsLVVj37P-FvlTGqMRub3ubKSQE4KQXAMOYqaeo",
+    "query_text": "PREFIX wde: <http://www.wikidata.org/entity/> PREFIX wdt: <http://www.wikidata.org/prop/direct/> SELECT * WHERE { ?var1 wdt:P39 wde:Q11696 ; ?var2 ?var3 } ",
+    "performance": {
+      "latency_0": 1562.8430843353271,
+      "latency_1": 1622.2131252288818,
+      "latency_2": 1574.0389823913574,
+      "mean_latency": 1586.3650639851887,
+      "min_latency": 1562.8430843353271,
+      "max_latency": 1622.2131252288818,
+      "time_outs": 0
+    }
+  },
+  {
+    "query_id": "http://lsq.aksw.org/lsqQuery-sGlAg84hVvKi0RRAA4Zupw_egzSSoO4kza9bAWvAQTMzeroOrMore",
+    "query_text": "PREFIX wde: <http://www.wikidata.org/entity/> PREFIX wdt: <http://www.wikidata.org/prop/direct/> SELECT ?var1 WHERE { ?var1 wdt:P31/(wdt:P279)* wde:Q16970 . ?var1 wdt:P17 wde:Q145 } ",
+    "performance": {
+      "latency_0": 1333.5850238800049,
+      "latency_1": 1326.4110088348389,
+      "latency_2": 1348.1330871582031,
+      "mean_latency": 1336.0430399576824,
+      "min_latency": 1326.4110088348389,
+      "max_latency": 1348.1330871582031,
+      "time_outs": 0
+    }
+  },
+  {
+    "query_id": "http://lsq.aksw.org/lsqQuery-joWJ8JssCSTi9o0R4mx4PeYcLMszWu9jfuSiNvgiATk",
+    "query_text": "PREFIX wde: <http://www.wikidata.org/entity/> PREFIX wdt: <http://www.wikidata.org/prop/direct/> SELECT ?var1 WHERE { ?var1 wdt:P31 wde:Q5 ; wdt:P21 wde:Q6581097 ; wdt:P21 ?var2 FILTER isBlank(?var2) } ",
+    "performance": {
+      "latency_0": 1138.164758682251,
+      "latency_1": 1141.0510540008545,
+      "latency_2": 1137.0933055877686,
+      "mean_latency": 1138.7697060902913,
+      "min_latency": 1137.0933055877686,
+      "max_latency": 1141.0510540008545,
+      "time_outs": 0
+    }
+  },
+  {
+    "query_id": "http://lsq.aksw.org/lsqQuery-UWQbvVGQygb3lccbigWt860zvLlTi9udF87ER4_o5MM",
+    "query_text": "PREFIX xsd: <http://www.w3.org/2001/XMLSchema#> PREFIX wdt: <http://www.wikidata.org/prop/direct/> SELECT   ?var1 WHERE { ?var1 wdt:P580 ?var2 ; wdt:P582 ?var3 FILTER ( ( ?var2 >= \"1984-11-01T00:00:00Z\"^^xsd:dateTime ) && ( ?var2 <= \"1994-11-31T23:59:59Z\"^^xsd:dateTime ) ) FILTER ( ( ?var3 >= \"1994-11-01T00:00:00Z\"^^xsd:dateTime ) && ( ?var3 <= \"2004-11-31T23:59:59Z\"^^xsd:dateTime ) ) } ",
+    "performance": {
+      "latency_0": 1420.1531410217283,
+      "latency_1": 1418.5006618499756,
+      "latency_2": 1429.558515548706,
+      "mean_latency": 1422.73743947347,
+      "min_latency": 1418.5006618499756,
+      "max_latency": 1429.558515548706,
+      "time_outs": 0
+    }
+  },
+  {
+    "query_id": "http://lsq.aksw.org/lsqQuery-_lqPou3QqqnY0kbjMLxZLUfq6YkhL7AhH1m1tlEOmTc",
+    "query_text": "PREFIX xsd: <http://www.w3.org/2001/XMLSchema#> PREFIX wdt: <http://www.wikidata.org/prop/direct/> SELECT   ?var1 WHERE { ?var1 wdt:P570 ?var2 FILTER ( ( ?var2 >= \"1982-04-01T00:00:00Z\"^^xsd:dateTime ) && ( ?var2 <= \"1982-04-31T23:59:59Z\"^^xsd:dateTime ) ) } ",
+    "performance": {
+      "latency_0": 1414.2122268676758,
+      "latency_1": 1357.898235321045,
+      "latency_2": 1400.301456451416,
+      "mean_latency": 1390.8039728800456,
+      "min_latency": 1357.898235321045,
+      "max_latency": 1414.2122268676758,
+      "time_outs": 0
+    }
+  },
+  {
+    "query_id": "http://lsq.aksw.org/lsqQuery-a84JdfuqE6vnkBnYr0F4s14PoUC-xn9ql1mLTVx-sz0manual_process",
+    "query_text": "SELECT ?var1Label ?var2 WHERE { ?var3 (<http://www.wikidata.org/prop/direct/P279>)+/<http://www.wikidata.org/prop/direct/P31> <http://www.wikidata.org/entity/Q11424> . ?var3 <http://www.w3.org/2000/01/rdf-schema#label> ?var1Label ; <http://www.wikidata.org/prop/direct/P345> ?var4 ; <http://www.wikidata.org/prop/direct/P577> ?var5 FILTER langMatches(lang(?var1Label), \"fr\") FILTER ( ?var5 > \"1970-01-23T12:00:00Z\"^^<http://www.w3.org/2001/XMLSchema#dateTime> ) }",
+    "performance": {
+      "latency_0": 1078.2287120819092,
+      "latency_1": 1080.399751663208,
+      "latency_2": 1089.2817974090576,
+      "mean_latency": 1082.6367537180583,
+      "min_latency": 1078.2287120819092,
+      "max_latency": 1089.2817974090576,
+      "time_outs": 0
+    }
+  },
+  {
+    "query_id": "http://lsq.aksw.org/755",
+    "query_text": "SELECT * WHERE { ?x1 <http://www.wikidata.org/prop/direct/P238> ?x2 . ?x1 <http://www.wikidata.org/prop/direct/P31> <http://www.wikidata.org/entity/Q1248784> . }",
+    "performance": {
+      "latency_0": 1453.8941383361816,
+      "latency_1": 1408.285140991211,
+      "latency_2": 1442.5206184387207,
+      "mean_latency": 1434.8999659220378,
+      "min_latency": 1408.285140991211,
+      "max_latency": 1453.8941383361816,
+      "time_outs": 0
+    }
+  },
+  {
+    "query_id": "http://lsq.aksw.org/lsqQuery-Zn515sqrmT4mVI3XezLOZH3X2Bp3EN1pAoOC6NcReOUoneOrMore",
+    "query_text": "PREFIX wde: <http://www.wikidata.org/entity/> PREFIX wdt: <http://www.wikidata.org/prop/direct/> SELECT ?var1 WHERE { ?var1 wdt:P31 wde:Q532 . ?var1 (wdt:P17)+ wde:Q668 } ",
+    "performance": {
+      "latency_0": 1840.4123783111568,
+      "latency_1": 1838.247537612915,
+      "latency_2": 1817.840576171875,
+      "mean_latency": 1832.1668306986487,
+      "min_latency": 1817.840576171875,
+      "max_latency": 1840.4123783111568,
+      "time_outs": 0
+    }
+  },
+  {
+    "query_id": "http://lsq.aksw.org/additionalWikidata80748zeroOrMore",
+    "query_text": "SELECT( COUNT (   ?var1 ) AS ?var2 ) WHERE { ?var1 ( <http://www.wikidata.org/prop/direct/P31> / <http://www.wikidata.org/prop/direct/P279> *) <http://www.wikidata.org/entity/Q82794> . OPTIONAL { ?var1 <http://www.wikidata.org/prop/direct/P131> ?var3 . } FILTER ( ( BOUND ( ?var3 ) ) ) . } ",
+    "performance": {
+      "latency_0": 1573.9295482635498,
+      "latency_1": 1595.6523418426514,
+      "latency_2": 1485.0914478302002,
+      "mean_latency": 1551.5577793121338,
+      "min_latency": 1485.0914478302002,
+      "max_latency": 1595.6523418426514,
+      "time_outs": 0
+    }
+  },
+  {
+    "query_id": "http://lsq.aksw.org/lsqQuery-I7jR7onUL92AuI7FpxgYnwTNHLdcdwf72y8aAkRDEqE",
+    "query_text": "PREFIX xsd: <http://www.w3.org/2001/XMLSchema#> PREFIX wdt: <http://www.wikidata.org/prop/direct/> SELECT   ?var1 WHERE { ?var1 wdt:P580 ?var2 ; wdt:P582 ?var3 FILTER ( ( ?var2 >= \"1941-04-01T00:00:00Z\"^^xsd:dateTime ) && ( ?var2 <= \"1951-04-31T23:59:59Z\"^^xsd:dateTime ) ) FILTER ( ( ?var3 >= \"1951-04-01T00:00:00Z\"^^xsd:dateTime ) && ( ?var3 <= \"1961-04-31T23:59:59Z\"^^xsd:dateTime ) ) } ",
+    "performance": {
+      "latency_0": 1470.0915813446045,
+      "latency_1": 1440.2854442596436,
+      "latency_2": 1463.1068706512451,
+      "mean_latency": 1457.8279654184978,
+      "min_latency": 1440.2854442596436,
+      "max_latency": 1470.0915813446045,
+      "time_outs": 0
+    }
+  },
+  {
+    "query_id": "http://lsq.aksw.org/lsqQuery-QxC6cDK27dQEhUpfO9Ldn-oSrbm7ddZoTWvOGP3fUiczeroOrMore",
+    "query_text": "PREFIX xsd: <http://www.w3.org/2001/XMLSchema#> PREFIX wde: <http://www.wikidata.org/entity/> PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#> PREFIX wdt: <http://www.wikidata.org/prop/direct/> SELECT ?var1 ?var1Label ?var2Label ?var3 WHERE { ?var4 wdt:P31/(wdt:P279)* wde:Q838948 . ?var4 wdt:P608 wde:Q20980830 ; wdt:P170 ?var1 . ?var1 wdt:P19 ?var2 . ?var2 wdt:P625 ?var3 OPTIONAL { ?var1 rdfs:label ?var5 FILTER ( lang(?var5) = \"en\" ) } OPTIONAL { ?var1 rdfs:label ?var6 FILTER ( lang(?var6) = \"es\" ) } OPTIONAL { ?var1 rdfs:label ?var7 FILTER ( lang(?var7) = \"fr\" ) } BIND(str(coalesce(?var7, ?var6, ?var5, strafter(str(?var1), \"string1\"))) AS ?var1Label) OPTIONAL { ?var2 rdfs:label ?var8 FILTER ( lang(?var8) = \"en\" ) } OPTIONAL { ?var2 rdfs:label ?var9 FILTER ( lang(?var9) = \"es\" ) } OPTIONAL { ?var2 rdfs:label ?var10 FILTER ( lang(?var10) = \"fr\" ) } BIND(str(coalesce(?var10, ?var9, ?var8, strafter(str(?var2), \"string1\"))) AS ?var2Label) } ",
+    "performance": {
+      "latency_0": 1218.6391353607178,
+      "latency_1": 1103.5983562469482,
+      "latency_2": 1231.8975925445557,
+      "mean_latency": 1184.7116947174072,
+      "min_latency": 1103.5983562469482,
+      "max_latency": 1231.8975925445557,
+      "time_outs": 0
+    }
+  },
+  {
+    "query_id": "http://lsq.aksw.org/lsqQuery-wvpXPD8GNLgJASDSJzPyOZdlahP7-9U_q9y4qlqEaDE",
+    "query_text": "PREFIX xsd: <http://www.w3.org/2001/XMLSchema#> PREFIX wdt: <http://www.wikidata.org/prop/direct/> SELECT   ?var1 WHERE { ?var1 wdt:P580 ?var2 ; wdt:P582 ?var3 FILTER ( ( ?var2 >= \"1956-09-01T00:00:00Z\"^^xsd:dateTime ) && ( ?var2 <= \"1966-09-31T23:59:59Z\"^^xsd:dateTime ) ) FILTER ( ( ?var3 >= \"1966-09-01T00:00:00Z\"^^xsd:dateTime ) && ( ?var3 <= \"1976-09-31T23:59:59Z\"^^xsd:dateTime ) ) } ",
+    "performance": {
+      "latency_0": 1460.726261138916,
+      "latency_1": 1418.423414230347,
+      "latency_2": 1447.8166103363037,
+      "mean_latency": 1442.3220952351887,
+      "min_latency": 1418.423414230347,
+      "max_latency": 1460.726261138916,
+      "time_outs": 0
+    }
+  },
+  {
+    "query_id": "http://lsq.aksw.org/lsqQuery-NAdhwovaX1_cwfry9TarUtUSS6mYUK0k9rlEGXkMFEA",
+    "query_text": "PREFIX xsd: <http://www.w3.org/2001/XMLSchema#> PREFIX wdt: <http://www.wikidata.org/prop/direct/> SELECT   ?var1 WHERE { ?var1 wdt:P569 ?var2 FILTER ( ( ?var2 >= \"1958-01-01T00:00:00Z\"^^xsd:dateTime ) && ( ?var2 <= \"1958-12-31T23:59:59Z\"^^xsd:dateTime ) ) } ",
+    "performance": {
+      "latency_0": 1809.406995773316,
+      "latency_1": 1792.6266193389893,
+      "latency_2": 1796.1137294769287,
+      "mean_latency": 1799.3824481964111,
+      "min_latency": 1792.6266193389893,
+      "max_latency": 1809.406995773316,
+      "time_outs": 0
+    }
+  },
+  {
+    "query_id": "http://lsq.aksw.org/lsqQuery-5CKdlMljd-qn30e0-4sXYLNqw7hRivCQoiQ6HxrhMLE",
+    "query_text": "PREFIX wde: <http://www.wikidata.org/entity/> PREFIX wdt: <http://www.wikidata.org/prop/direct/> SELECT ?var1 WHERE { ?var2 wdt:P27 wde:Q159 ; wdt:P21 wde:Q6581097 ; wdt:P734 ?var1 } ",
+    "performance": {
+      "latency_0": 1233.1888675689695,
+      "latency_1": 1235.3603839874268,
+      "latency_2": 1225.7030010223389,
+      "mean_latency": 1231.4174175262451,
+      "min_latency": 1225.7030010223389,
+      "max_latency": 1235.3603839874268,
+      "time_outs": 0
+    }
+  },
+  {
+    "query_id": "http://lsq.aksw.org/lsqQuery-Sr61wgQALkbto-CIgJ8FbyCNZs_iOEukszx2V5_zd2EzeroOrMore",
+    "query_text": "PREFIX wde: <http://www.wikidata.org/entity/> SELECT   ?var1 WHERE { ?var1 (<http://www.wikidata.org/prop/direct/P131>)* wde:Q3083 . ?var1 <http://www.wikidata.org/prop/direct/P31>/(<http://www.wikidata.org/prop/direct/P279>)* wde:Q16970 } ",
+    "performance": {
+      "latency_0": 1167.219877243042,
+      "latency_1": 1342.7867889404297,
+      "latency_2": 1194.5667266845703,
+      "mean_latency": 1234.857797622681,
+      "min_latency": 1167.219877243042,
+      "max_latency": 1342.7867889404297,
+      "time_outs": 0
+    }
+  },
+  {
+    "query_id": "http://lsq.aksw.org/lsqQuery-u29e6Pud9MSHrWwKEwgNePI6CdLjK9drM7d43yDWwRM",
+    "query_text": "PREFIX xsd: <http://www.w3.org/2001/XMLSchema#> PREFIX wdt: <http://www.wikidata.org/prop/direct/> SELECT   ?var1 WHERE { ?var1 wdt:P570 ?var2 FILTER ( ( ?var2 >= \"1970-11-01T00:00:00Z\"^^xsd:dateTime ) && ( ?var2 <= \"1970-11-31T23:59:59Z\"^^xsd:dateTime ) ) } ",
+    "performance": {
+      "latency_0": 1664.6556854248047,
+      "latency_1": 1641.5657997131348,
+      "latency_2": 1643.6400413513184,
+      "mean_latency": 1649.953842163086,
+      "min_latency": 1641.5657997131348,
+      "max_latency": 1664.6556854248047,
+      "time_outs": 0
+    }
+  },
+  {
+    "query_id": "http://lsq.aksw.org/lsqQuery-cMbOSkBPUNQ--uA17oOgd_OsZHv-XTLKTtzCsTH9iNc",
+    "query_text": "PREFIX xsd: <http://www.w3.org/2001/XMLSchema#> PREFIX wdt: <http://www.wikidata.org/prop/direct/> SELECT   ?var1 WHERE { ?var1 wdt:P580 ?var2 ; wdt:P582 ?var3 FILTER ( ( ?var2 >= \"1940-04-01T00:00:00Z\"^^xsd:dateTime ) && ( ?var2 <= \"1950-04-31T23:59:59Z\"^^xsd:dateTime ) ) FILTER ( ( ?var3 >= \"1950-04-01T00:00:00Z\"^^xsd:dateTime ) && ( ?var3 <= \"1960-04-31T23:59:59Z\"^^xsd:dateTime ) ) } ",
+    "performance": {
+      "latency_0": 1484.729290008545,
+      "latency_1": 1439.2948150634766,
+      "latency_2": 1476.84645652771,
+      "mean_latency": 1466.9568538665771,
+      "min_latency": 1439.2948150634766,
+      "max_latency": 1484.729290008545,
+      "time_outs": 0
+    }
+  },
+  {
+    "query_id": "http://lsq.aksw.org/lsqQuery-Bqy_Xot07M8JcJpke23ZsOi2TUQtJRJP9iyzGc9VLaY",
+    "query_text": "PREFIX wde: <http://www.wikidata.org/entity/> PREFIX wdt: <http://www.wikidata.org/prop/direct/> SELECT ?var1 ?var2 ?var3 ?var4 WHERE { ?var1 wdt:P31 ?var5 . ?var5 (wdt:P279)* wde:Q87167 OPTIONAL { ?var1 wdt:P18 ?var2 } OPTIONAL { ?var1 wdt:P571 ?var3 } OPTIONAL { ?var1 wdt:P195 ?var4 } } ",
+    "performance": {
+      "latency_0": 1526.0419845581057,
+      "latency_1": 1574.104070663452,
+      "latency_2": 1537.9345417022705,
+      "mean_latency": 1546.026865641276,
+      "min_latency": 1526.0419845581057,
+      "max_latency": 1574.104070663452,
+      "time_outs": 0
+    }
+  },
+  {
+    "query_id": "http://lsq.aksw.org/lsqQuery-PIzJnfMliPSbbiUiKvvODfU5wvLIovhFP3N8eO_HZlozeroOrMore",
+    "query_text": "PREFIX wde: <http://www.wikidata.org/entity/> PREFIX wdt: <http://www.wikidata.org/prop/direct/> SELECT ?var1 ?var1Label WHERE { ?var1 wdt:P31 wde:Q5 . ?var1 wdt:P106/(wdt:P279)* wde:Q1028181 . ?var1 wdt:P1559 ?var1Label } ",
+    "performance": {
+      "latency_0": 1829.6046257019043,
+      "latency_1": 1820.216417312622,
+      "latency_2": 1826.90691947937,
+      "mean_latency": 1825.5759874979656,
+      "min_latency": 1820.216417312622,
+      "max_latency": 1829.6046257019043,
+      "time_outs": 0
+    }
+  },
+  {
+    "query_id": "http://lsq.aksw.org/1114",
+    "query_text": "SELECT * WHERE { ?x1 <http://www.wikidata.org/prop/direct/P17> <http://www.wikidata.org/entity/Q183> . ?x1 <http://www.wikidata.org/prop/direct/P31> <http://www.wikidata.org/entity/Q4830453> . OPTIONAL { ?x1 <http://www.wikidata.org/prop/direct/P355> ?x2 . } OPTIONAL { ?x1 <http://www.wikidata.org/prop/direct/P452> ?x3 . } OPTIONAL { ?x1 <http://www.wikidata.org/prop/direct/P1128> ?x4 . } OPTIONAL { ?x1 <http://www.wikidata.org/prop/direct/P2139> ?x5 . } OPTIONAL { ?x1 <http://www.wikidata.org/prop/direct/P2403> ?x6 . } OPTIONAL { ?x1 <http://www.wikidata.org/prop/direct/P213> ?x7 . } OPTIONAL { ?x1 <http://www.wikidata.org/prop/direct/P17> ?x8 . } }",
+    "performance": {
+      "latency_0": 2026.212215423584,
+      "latency_1": 2015.7804489135744,
+      "latency_2": 2014.134407043457,
+      "mean_latency": 2018.7090237935383,
+      "min_latency": 2014.134407043457,
+      "max_latency": 2026.212215423584,
+      "time_outs": 0
+    }
+  },
+  {
+    "query_id": "http://lsq.aksw.org/lsqQuery-DtOcirYW5fKcvTx64WazhMN3VPCZC78Yww1FQLibBrQ",
+    "query_text": "PREFIX xsd: <http://www.w3.org/2001/XMLSchema#> PREFIX wdt: <http://www.wikidata.org/prop/direct/> SELECT ?var1 ?var2 WHERE { BIND(iri(concat(\"string1\", ?var3)) AS ?var2) ?var1 wdt:P2347 ?var3 } ",
+    "performance": {
+      "latency_0": 1126.9850730895996,
+      "latency_1": 1167.8354740142822,
+      "latency_2": 1166.8438911437988,
+      "mean_latency": 1153.8881460825603,
+      "min_latency": 1126.9850730895996,
+      "max_latency": 1167.8354740142822,
+      "time_outs": 0
+    }
+  },
+  {
+    "query_id": "http://lsq.aksw.org/lsqQuery-SrSfN5-EAUHLT5gCLsmqT1GO8BvgFGuNpq2wE8Qc7BA",
+    "query_text": "PREFIX wde: <http://www.wikidata.org/entity/> PREFIX wdt: <http://www.wikidata.org/prop/direct/> SELECT ?var1 ?var2 WHERE { ?var1 wdt:P352 ?var2 ; wdt:P703 wde:Q15978631 } ",
+    "performance": {
+      "latency_0": 1934.999704360962,
+      "latency_1": 1926.396369934082,
+      "latency_2": 1934.9536895751955,
+      "mean_latency": 1932.1165879567463,
+      "min_latency": 1926.396369934082,
+      "max_latency": 1934.999704360962,
+      "time_outs": 0
+    }
+  },
+  {
+    "query_id": "http://lsq.aksw.org/lsqQuery-3g5Qu0qU4EZTL4kycWiXc_2pzvIv_Oob7NUtr1LgnzU",
+    "query_text": "PREFIX xsd: <http://www.w3.org/2001/XMLSchema#> PREFIX wdt: <http://www.wikidata.org/prop/direct/> SELECT   ?var1 WHERE { ?var1 wdt:P569 ?var2 FILTER ( ( ?var2 >= \"1967-01-01T00:00:00Z\"^^xsd:dateTime ) && ( ?var2 <= \"1967-12-31T23:59:59Z\"^^xsd:dateTime ) ) } ",
+    "performance": {
+      "latency_0": 1681.4134120941162,
+      "latency_1": 1751.7447471618652,
+      "latency_2": 1693.8326358795166,
+      "mean_latency": 1708.9969317118328,
+      "min_latency": 1681.4134120941162,
+      "max_latency": 1751.7447471618652,
+      "time_outs": 0
+    }
+  },
+  {
+    "query_id": "http://lsq.aksw.org/lsqQuery-jF3Zo0CT6pdpw7o4LwXrUhMu6SJLTa2k3osSV_MpeNQmanual_process",
+    "query_text": "SELECT (\"MERGE\" AS ?var1) (strafter(str(?var2), str(<http://www.wikidata.org/entity/>)) AS ?var3) (strafter(str(?var4), str(<http://www.wikidata.org/entity/>)) AS ?var5) WHERE { ?var4 ^<http://www.wikidata.org/prop/direct/P762>/<http://www.wikidata.org/prop/direct/P762> ?var2 . ?var4 ^<http://www.wikidata.org/prop/direct/P625>/<http://www.wikidata.org/prop/direct/P625> ?var2 FILTER ( ?var4 != ?var2 ) }",
+    "performance": {
+      "latency_0": 1360.4674339294434,
+      "latency_1": 1362.0502948760986,
+      "latency_2": 1367.6974773406982,
+      "mean_latency": 1363.405068715413,
+      "min_latency": 1360.4674339294434,
+      "max_latency": 1367.6974773406982,
+      "time_outs": 0
+    }
+  },
+  {
+    "query_id": "http://lsq.aksw.org/128",
+    "query_text": "SELECT * WHERE { ?x1 <http://www.wikidata.org/prop/direct/P3192> ?x2 . }",
+    "performance": {
+      "latency_0": 1296.3669300079346,
+      "latency_1": 1306.790828704834,
+      "latency_2": 1317.9123401641846,
+      "mean_latency": 1307.0233662923176,
+      "min_latency": 1296.3669300079346,
+      "max_latency": 1317.9123401641846,
+      "time_outs": 0
+    }
+  },
+  {
+    "query_id": "http://lsq.aksw.org/lsqQuery-X8L3__lsqubnx8u8CiYjbfjXExf8qN6Bjp5JuCiZa3s",
+    "query_text": "PREFIX wde: <http://www.wikidata.org/entity/> PREFIX wdt: <http://www.wikidata.org/prop/direct/> SELECT   ?var1 ?var2 ?var3 WHERE { ?var1 wdt:P352 ?var2 ; wdt:P2888 ?var3 ; wdt:P703 wde:Q15978631 } ",
+    "performance": {
+      "latency_0": 1632.4081420898438,
+      "latency_1": 1805.4673671722408,
+      "latency_2": 1746.171474456787,
+      "mean_latency": 1728.015661239624,
+      "min_latency": 1632.4081420898438,
+      "max_latency": 1805.4673671722408,
+      "time_outs": 0
+    }
+  },
+  {
+    "query_id": "http://lsq.aksw.org/lsqQuery-92mdTgiNLeTe6gjiWxnF5l9cSb0TG3XEksAO-8ihtrk",
+    "query_text": "PREFIX xsd: <http://www.w3.org/2001/XMLSchema#> PREFIX wdt: <http://www.wikidata.org/prop/direct/> SELECT   ?var1 WHERE { ?var1 wdt:P570 ?var2 FILTER ( ( ?var2 >= \"1986-01-01T00:00:00Z\"^^xsd:dateTime ) && ( ?var2 <= \"1986-12-31T23:59:59Z\"^^xsd:dateTime ) ) } ",
+    "performance": {
+      "latency_0": 1109.63773727417,
+      "latency_1": 1130.256414413452,
+      "latency_2": 1096.5750217437744,
+      "mean_latency": 1112.1563911437988,
+      "min_latency": 1096.5750217437744,
+      "max_latency": 1130.256414413452,
+      "time_outs": 0
+    }
+  },
+  {
+    "query_id": "http://lsq.aksw.org/additionalWikidata15340",
+    "query_text": "SELECT( COUNT (   ?var1 ) AS ?var2 ) WHERE { ?var3 ?var1 ?var4 . } ",
+    "performance": {
+      "latency_0": 1006.8984031677246,
+      "latency_1": 1011.2423896789552,
+      "latency_2": 1721.662998199463,
+      "mean_latency": 1246.6012636820476,
+      "min_latency": 1006.8984031677246,
+      "max_latency": 1721.662998199463,
+      "time_outs": 0
+    }
+  },
+  {
+    "query_id": "http://lsq.aksw.org/633",
+    "query_text": "SELECT * WHERE { ?x1 <http://www.wikidata.org/prop/direct/P17> ?x2 . ?x2 <http://www.wikidata.org/prop/direct/P297> ?x3 . ?x1 <http://www.wikidata.org/prop/direct/P31> <http://www.wikidata.org/entity/Q3918> . }",
+    "performance": {
+      "latency_0": 1465.1038646697998,
+      "latency_1": 1467.6213264465332,
+      "latency_2": 1467.3383235931396,
+      "mean_latency": 1466.687838236491,
+      "min_latency": 1465.1038646697998,
+      "max_latency": 1467.6213264465332,
+      "time_outs": 0
+    }
+  },
+  {
+    "query_id": "http://lsq.aksw.org/lsqQuery-M5s2CTwPxYh1ptP0IopfoaP6-1Jz6jXwJxtZdybCKlg",
+    "query_text": "PREFIX wdt: <http://www.wikidata.org/prop/direct/> SELECT ?var1 ?var2 ?var3 ?var4 ?var5 WHERE { ?var1 wdt:P4963 ?var6 OPTIONAL { ?var1 wdt:P569 ?var3 } OPTIONAL { ?var1 wdt:P570 ?var4 } OPTIONAL { ?var1 wdt:P106 ?var5 } OPTIONAL { ?var1 wdt:P18 ?var2 } } ",
+    "performance": {
+      "latency_0": 1362.4930381774902,
+      "latency_1": 1342.714548110962,
+      "latency_2": 1454.9295902252195,
+      "mean_latency": 1386.712392171224,
+      "min_latency": 1342.714548110962,
+      "max_latency": 1454.9295902252195,
+      "time_outs": 0
+    }
+  },
+  {
+    "query_id": "http://lsq.aksw.org/additionalWikidata122813",
+    "query_text": "SELECT( COUNT (   ?var1 ) AS ?var2 ) WHERE { ?var3 <http://www.wikidata.org/prop/direct/P1433> ?var1 . } ",
+    "performance": {
+      "latency_0": 1072.8840827941897,
+      "latency_1": 1084.4988822937012,
+      "latency_2": 1240.5953407287598,
+      "mean_latency": 1132.6594352722168,
+      "min_latency": 1072.8840827941897,
+      "max_latency": 1240.5953407287598,
+      "time_outs": 0
+    }
+  },
+  {
+    "query_id": "http://lsq.aksw.org/additionalWikidata16520",
+    "query_text": "SELECT ?var1 WHERE { ?var1 <http://www.wikidata.org/prop/direct/P131> ?var2 . ?var2 <http://www.wikidata.org/prop/direct/P131> * <http://www.wikidata.org/entity/Q108106> . ?var1 <http://www.wikidata.org/prop/direct/P31> ?var3 . ?var3 <http://www.wikidata.org/prop/direct/P279> * <http://www.wikidata.org/entity/Q56061> . } ",
+    "performance": {
+      "latency_0": 1468.163013458252,
+      "latency_1": 1454.6711444854736,
+      "latency_2": 1535.9783172607422,
+      "mean_latency": 1486.270825068156,
+      "min_latency": 1454.6711444854736,
+      "max_latency": 1535.9783172607422,
+      "time_outs": 0
+    }
+  },
+  {
+    "query_id": "http://lsq.aksw.org/lsqQuery-0ZVObnLkgmWU7CWzx6YxjfQfuO1hMo5B4_LTTanViBAmanual_process",
+    "query_text": "SELECT * WHERE { ?var1 <http://www.wikidata.org/prop/direct/P31> <http://www.wikidata.org/entity/Q55488> ; <http://www.wikidata.org/prop/direct/P17> <http://www.wikidata.org/entity/Q213> ; <http://www.wikidata.org/prop/direct/P131> ?var2 . ?var2 ^<http://www.wikidata.org/prop/direct/P131> ?var3 . ?var3 <http://www.wikidata.org/prop/direct/P31> <http://www.wikidata.org/entity/Q55488> }",
+    "performance": {
+      "latency_0": 1149.068832397461,
+      "latency_1": 1176.6154766082764,
+      "latency_2": 1204.0259838104248,
+      "mean_latency": 1176.5700976053874,
+      "min_latency": 1149.068832397461,
+      "max_latency": 1204.0259838104248,
+      "time_outs": 0
+    }
+  },
+  {
+    "query_id": "http://lsq.aksw.org/lsqQuery-MKefDrLc8n_Q9aTmQscWNXKiIzewf7YMFKf0x3n7VpUzeroOrMore",
+    "query_text": "PREFIX wde: <http://www.wikidata.org/entity/> SELECT ?var1 WHERE { ?var1 (<http://www.wikidata.org/prop/direct/P131>)* wde:Q1400 . ?var1 <http://www.wikidata.org/prop/direct/P31>/(<http://www.wikidata.org/prop/direct/P279>)* wde:Q2116321 } ",
+    "performance": {
+      "latency_0": 1689.9940967559814,
+      "latency_1": 1584.20991897583,
+      "latency_2": 1756.300449371338,
+      "mean_latency": 1676.8348217010498,
+      "min_latency": 1584.20991897583,
+      "max_latency": 1756.300449371338,
+      "time_outs": 0
+    }
+  },
+  {
+    "query_id": "http://lsq.aksw.org/lsqQuery-l1TVI7JFal1pJgqqADyqNhtkKBmWPjF94QWroAY6g3I",
+    "query_text": "PREFIX wde: <http://www.wikidata.org/entity/> SELECT ?var1 ?var1Label WHERE { ?var1 <http://www.wikidata.org/prop/direct/P31>/(<http://www.wikidata.org/prop/direct/P279>)* wde:Q484170 } ",
+    "performance": {
+      "latency_0": 1545.5100536346436,
+      "latency_1": 1549.6528148651123,
+      "latency_2": 1547.6901531219482,
+      "mean_latency": 1547.6176738739014,
+      "min_latency": 1545.5100536346436,
+      "max_latency": 1549.6528148651123,
+      "time_outs": 0
+    }
+  },
+  {
+    "query_id": "http://lsq.aksw.org/lsqQuery-hp_F3FWNrcqRokvwUPLJSY6AYGDAvxG0gvuza4Ba_aM",
+    "query_text": "PREFIX wdt: <http://www.wikidata.org/prop/direct/> SELECT ?var1 ?var2 ?var3 WHERE { ?var1 wdt:P4765 ?var4 ; wdt:P571 ?var2 } ",
+    "performance": {
+      "latency_0": 1096.3952541351318,
+      "latency_1": 1073.2078552246094,
+      "latency_2": 1084.0880870819092,
+      "mean_latency": 1084.5637321472168,
+      "min_latency": 1073.2078552246094,
+      "max_latency": 1096.3952541351318,
+      "time_outs": 0
+    }
+  },
+  {
+    "query_id": "http://lsq.aksw.org/lsqQuery-JpARi-OXovA-3vqcQccykrAaChku5mddc27HMQy3E2A",
+    "query_text": "PREFIX xsd: <http://www.w3.org/2001/XMLSchema#> PREFIX wde: <http://www.wikidata.org/entity/> PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#> PREFIX wdt: <http://www.wikidata.org/prop/direct/> PREFIX url: <http://schema.org/> SELECT   ?var1 ?var2 ?var3 ?var4 ?var5 WHERE { ?var1 wdt:P31 wde:Q5 ; wdt:P27 wde:Q212 OPTIONAL { ?var1 rdfs:label ?var2 FILTER ( lang(?var2) = \"uk\" ) } OPTIONAL { ?var1 rdfs:label ?var3 FILTER ( lang(?var3) = \"en\" ) } OPTIONAL { ?var1 url:description ?var4 FILTER ( lang(?var4) = \"uk\" ) } OPTIONAL { ?var1 url:description ?var5 FILTER ( lang(?var5) = \"en\" ) } } ",
+    "performance": {
+      "latency_0": 1328.681707382202,
+      "latency_1": 1324.252367019653,
+      "latency_2": 1341.156244277954,
+      "mean_latency": 1331.3634395599363,
+      "min_latency": 1324.252367019653,
+      "max_latency": 1341.156244277954,
+      "time_outs": 0
+    }
+  },
+  {
+    "query_id": "http://lsq.aksw.org/lsqQuery-c0wyNHus_-hUURfU9MEPH0OiaCSO9CLrGm9b7laL8iE",
+    "query_text": "PREFIX xsd: <http://www.w3.org/2001/XMLSchema#> PREFIX wdt: <http://www.wikidata.org/prop/direct/> SELECT   ?var1 WHERE { ?var1 wdt:P580 ?var2 ; wdt:P582 ?var3 FILTER ( ( ?var2 >= \"1945-11-01T00:00:00Z\"^^xsd:dateTime ) && ( ?var2 <= \"1955-11-31T23:59:59Z\"^^xsd:dateTime ) ) FILTER ( ( ?var3 >= \"1955-11-01T00:00:00Z\"^^xsd:dateTime ) && ( ?var3 <= \"1965-11-31T23:59:59Z\"^^xsd:dateTime ) ) } ",
+    "performance": {
+      "latency_0": 1468.7447547912598,
+      "latency_1": 1438.6038780212402,
+      "latency_2": 1455.5439949035645,
+      "mean_latency": 1454.2975425720217,
+      "min_latency": 1438.6038780212402,
+      "max_latency": 1468.7447547912598,
+      "time_outs": 0
+    }
+  },
+  {
+    "query_id": "http://lsq.aksw.org/lsqQuery-NPr5XlKeJpaCR4BmK753hxJD5cdBZ_98EQTOhDevIcU",
+    "query_text": "PREFIX xsd: <http://www.w3.org/2001/XMLSchema#> PREFIX wdt: <http://www.wikidata.org/prop/direct/> SELECT   ?var1 WHERE { ?var1 wdt:P580 ?var2 ; wdt:P582 ?var3 FILTER ( ( ?var2 >= \"1943-11-01T00:00:00Z\"^^xsd:dateTime ) && ( ?var2 <= \"1953-11-31T23:59:59Z\"^^xsd:dateTime ) ) FILTER ( ( ?var3 >= \"1953-11-01T00:00:00Z\"^^xsd:dateTime ) && ( ?var3 <= \"1963-11-31T23:59:59Z\"^^xsd:dateTime ) ) } ",
+    "performance": {
+      "latency_0": 1475.034236907959,
+      "latency_1": 1445.4379081726074,
+      "latency_2": 1456.82954788208,
+      "mean_latency": 1459.100564320882,
+      "min_latency": 1445.4379081726074,
+      "max_latency": 1475.034236907959,
+      "time_outs": 0
+    }
+  },
+  {
+    "query_id": "http://lsq.aksw.org/lsqQuery-eVN-7su5Kl6zVts24Vo2Oy976KNo_l1g-5Pwd0L-0Ec",
+    "query_text": "PREFIX wdt: <http://www.wikidata.org/prop/direct/> SELECT * WHERE { ?var1 wdt:P407 ?var1 } ",
+    "performance": {
+      "latency_0": 1142.6877975463867,
+      "latency_1": 1141.4916515350342,
+      "latency_2": 1165.3563976287842,
+      "mean_latency": 1149.845282236735,
+      "min_latency": 1141.4916515350342,
+      "max_latency": 1165.3563976287842,
+      "time_outs": 0
+    }
+  },
+  {
+    "query_id": "http://lsq.aksw.org/lsqQuery-8K06nGxxf130NPkLkKMFsp7vEte1WESF9Uoas7OhW0U",
+    "query_text": "PREFIX xsd: <http://www.w3.org/2001/XMLSchema#> PREFIX wdt: <http://www.wikidata.org/prop/direct/> SELECT   ?var1 WHERE { ?var1 wdt:P580 ?var2 ; wdt:P582 ?var3 FILTER ( ( ?var2 >= \"1927-09-01T00:00:00Z\"^^xsd:dateTime ) && ( ?var2 <= \"1937-09-31T23:59:59Z\"^^xsd:dateTime ) ) FILTER ( ( ?var3 >= \"1937-09-01T00:00:00Z\"^^xsd:dateTime ) && ( ?var3 <= \"1947-09-31T23:59:59Z\"^^xsd:dateTime ) ) } ",
+    "performance": {
+      "latency_0": 1488.8498783111572,
+      "latency_1": 1473.71506690979,
+      "latency_2": 1503.2014846801758,
+      "mean_latency": 1488.588809967041,
+      "min_latency": 1473.71506690979,
+      "max_latency": 1503.2014846801758,
+      "time_outs": 0
+    }
+  },
+  {
+    "query_id": "http://lsq.aksw.org/lsqQuery-U0_9GzEvDWTPqPHpES1PIzlqtBAHEuFhwes79LBXooo",
+    "query_text": "PREFIX wde: <http://www.wikidata.org/entity/> SELECT ?var1 WHERE { ?var1 <http://www.wikidata.org/prop/direct/P31>/(<http://www.wikidata.org/prop/direct/P279>)* wde:Q16917 } ",
+    "performance": {
+      "latency_0": 1978.781700134277,
+      "latency_1": 1959.550142288208,
+      "latency_2": 1976.9890308380127,
+      "mean_latency": 1971.773624420166,
+      "min_latency": 1959.550142288208,
+      "max_latency": 1978.781700134277,
+      "time_outs": 0
+    }
+  },
+  {
+    "query_id": "http://lsq.aksw.org/lsqQuery-xSr_ysW9c3t_OTW68W99jycZxOiMk58e2kD40v4Ik8M",
+    "query_text": "PREFIX wde: <http://www.wikidata.org/entity/> PREFIX wdt: <http://www.wikidata.org/prop/direct/> SELECT   ?var1 ?var2 WHERE { ?var1 wdt:P31 wde:Q55488 ; ?var3 wde:Q145 ; wdt:P646 ?var2 } ",
+    "performance": {
+      "latency_0": 2052.117347717285,
+      "latency_1": 2038.994550704956,
+      "latency_2": 2048.01344871521,
+      "mean_latency": 2046.375115712484,
+      "min_latency": 2038.994550704956,
+      "max_latency": 2052.117347717285,
+      "time_outs": 0
+    }
+  },
+  {
+    "query_id": "http://lsq.aksw.org/lsqQuery-U2OzMWz5WwPk9s_kq1MQXtuFLxs3tUHUyunuwd9Cl74",
+    "query_text": "PREFIX xsd: <http://www.w3.org/2001/XMLSchema#> PREFIX wdt: <http://www.wikidata.org/prop/direct/> SELECT   ?var1 WHERE { ?var1 wdt:P580 ?var2 ; wdt:P582 ?var3 FILTER ( ( ?var2 >= \"1956-02-01T00:00:00Z\"^^xsd:dateTime ) && ( ?var2 <= \"1966-02-31T23:59:59Z\"^^xsd:dateTime ) ) FILTER ( ( ?var3 >= \"1966-02-01T00:00:00Z\"^^xsd:dateTime ) && ( ?var3 <= \"1976-02-31T23:59:59Z\"^^xsd:dateTime ) ) } ",
+    "performance": {
+      "latency_0": 1447.9398727416992,
+      "latency_1": 1446.0978507995603,
+      "latency_2": 1463.490009307861,
+      "mean_latency": 1452.5092442830403,
+      "min_latency": 1446.0978507995603,
+      "max_latency": 1463.490009307861,
+      "time_outs": 0
+    }
+  },
+  {
+    "query_id": "http://lsq.aksw.org/lsqQuery-hkWSe3ewV3TnK0bzOV0VkcLELy-nbtSJaZ31ELgjS3Imanual_process",
+    "query_text": "SELECT ?var1 ?var1Label ?var2 ?var3 WHERE { ?var1 <http://www.wikidata.org/prop/direct/P17> <http://www.wikidata.org/entity/Q213> ; <http://www.wikidata.org/prop/direct/P625> ?var2 . ?var1 (<http://www.wikidata.org/prop/direct/P31>)+ <http://www.wikidata.org/entity/Q2309609> OPTIONAL { ?var1 <http://www.wikidata.org/prop/direct/P18> ?var3 } }",
+    "performance": {
+      "latency_0": 1957.559585571289,
+      "latency_1": 1950.598955154419,
+      "latency_2": 1949.481964111328,
+      "mean_latency": 1952.5468349456787,
+      "min_latency": 1949.481964111328,
+      "max_latency": 1957.559585571289,
+      "time_outs": 0
+    }
+  },
+  {
+    "query_id": "http://lsq.aksw.org/lsqQuery-A8FuE_MzHUpWkxZSzsalefWT_WlZo6SbHxjkqxJdeHQ",
+    "query_text": "PREFIX wde: <http://www.wikidata.org/entity/> PREFIX wdt: <http://www.wikidata.org/prop/direct/> SELECT ?var1 ?var2 ?var3 WHERE { ?var1 wdt:P31 wde:Q47345468 OPTIONAL { ?var1 wdt:P31 ?var2 FILTER ( ?var2 != wde:Q47345468 ) } OPTIONAL { ?var1 wdt:P3450 ?var3 } } ",
+    "performance": {
+      "latency_0": 1206.8655490875244,
+      "latency_1": 1203.782558441162,
+      "latency_2": 1217.1144485473633,
+      "mean_latency": 1209.2541853586831,
+      "min_latency": 1203.782558441162,
+      "max_latency": 1217.1144485473633,
+      "time_outs": 0
+    }
+  },
+  {
+    "query_id": "http://lsq.aksw.org/lsqQuery-JjKOCmzl5iz2J7YCJpVAAYUdcclh0jm-2ioTmnD3Lgo",
+    "query_text": "PREFIX xsd: <http://www.w3.org/2001/XMLSchema#> PREFIX wdt: <http://www.wikidata.org/prop/direct/> SELECT   ?var1 WHERE { ?var1 wdt:P569 ?var2 FILTER ( ( ?var2 >= \"1963-01-01T00:00:00Z\"^^xsd:dateTime ) && ( ?var2 <= \"1963-12-31T23:59:59Z\"^^xsd:dateTime ) ) } ",
+    "performance": {
+      "latency_0": 1861.147165298462,
+      "latency_1": 1856.1441898345947,
+      "latency_2": 1841.5353298187256,
+      "mean_latency": 1852.9422283172607,
+      "min_latency": 1841.5353298187256,
+      "max_latency": 1861.147165298462,
+      "time_outs": 0
+    }
+  },
+  {
+    "query_id": "http://lsq.aksw.org/lsqQuery-j73x05X7JjTLKJifyTVmr55fiRwNvNcYqv0rjWWmbsg",
+    "query_text": "PREFIX xsd: <http://www.w3.org/2001/XMLSchema#> PREFIX wdt: <http://www.wikidata.org/prop/direct/> SELECT   ?var1 WHERE { ?var1 wdt:P580 ?var2 ; wdt:P582 ?var3 FILTER ( ( ?var2 >= \"1947-11-01T00:00:00Z\"^^xsd:dateTime ) && ( ?var2 <= \"1957-11-31T23:59:59Z\"^^xsd:dateTime ) ) FILTER ( ( ?var3 >= \"1957-11-01T00:00:00Z\"^^xsd:dateTime ) && ( ?var3 <= \"1967-11-31T23:59:59Z\"^^xsd:dateTime ) ) } ",
+    "performance": {
+      "latency_0": 1465.648889541626,
+      "latency_1": 1430.3221702575684,
+      "latency_2": 1461.8139266967771,
+      "mean_latency": 1452.5949954986572,
+      "min_latency": 1430.3221702575684,
+      "max_latency": 1465.648889541626,
+      "time_outs": 0
+    }
+  },
+  {
+    "query_id": "http://lsq.aksw.org/lsqQuery-25KQODlqaHLsDrLQt-LC4N6UlN63D4sRo0G3zerH_4k",
+    "query_text": "PREFIX wde: <http://www.wikidata.org/entity/> SELECT ?var1 WHERE { ?var1 <http://www.wikidata.org/prop/direct/P31>/(<http://www.wikidata.org/prop/direct/P279>)* wde:Q12280 } ",
+    "performance": {
+      "latency_0": 2019.601583480835,
+      "latency_1": 2021.4829444885247,
+      "latency_2": 2006.746530532837,
+      "mean_latency": 2015.9436861673992,
+      "min_latency": 2006.746530532837,
+      "max_latency": 2021.4829444885247,
+      "time_outs": 0
+    }
+  },
+  {
+    "query_id": "http://lsq.aksw.org/lsqQuery-UITWnBMPZs6UXfimh7ZXI8Pv84m1YLSFLJLbJqV0Tsk",
+    "query_text": "PREFIX xsd: <http://www.w3.org/2001/XMLSchema#> PREFIX wdt: <http://www.wikidata.org/prop/direct/> SELECT   ?var1 WHERE { ?var1 wdt:P569 ?var2 FILTER ( ( ?var2 >= \"1920-01-01T00:00:00Z\"^^xsd:dateTime ) && ( ?var2 <= \"1920-12-31T23:59:59Z\"^^xsd:dateTime ) ) } ",
+    "performance": {
+      "latency_0": 1210.1492881774902,
+      "latency_1": 1213.3560180664062,
+      "latency_2": 1207.242727279663,
+      "mean_latency": 1210.2493445078533,
+      "min_latency": 1207.242727279663,
+      "max_latency": 1213.3560180664062,
+      "time_outs": 0
+    }
+  },
+  {
+    "query_id": "http://lsq.aksw.org/lsqQuery-Sr61wgQALkbto-CIgJ8FbyCNZs_iOEukszx2V5_zd2EoneOrMore",
+    "query_text": "PREFIX wde: <http://www.wikidata.org/entity/> SELECT   ?var1 WHERE { ?var1 (<http://www.wikidata.org/prop/direct/P131>)+ wde:Q3083 . ?var1 <http://www.wikidata.org/prop/direct/P31>/(<http://www.wikidata.org/prop/direct/P279>)+ wde:Q16970 } ",
+    "performance": {
+      "latency_0": 1074.1465091705322,
+      "latency_1": 1065.0250911712646,
+      "latency_2": 1075.6254196166992,
+      "mean_latency": 1071.599006652832,
+      "min_latency": 1065.0250911712646,
+      "max_latency": 1075.6254196166992,
+      "time_outs": 0
+    }
+  },
+  {
+    "query_id": "http://lsq.aksw.org/lsqQuery-nFQean8RC7MdeSyjl6GUIzFV_TD8N3HttsuTM8hM6QI",
+    "query_text": "PREFIX xsd: <http://www.w3.org/2001/XMLSchema#> PREFIX wdt: <http://www.wikidata.org/prop/direct/> SELECT   ?var1 WHERE { ?var1 wdt:P570 ?var2 FILTER ( ( ?var2 >= \"1983-02-01T00:00:00Z\"^^xsd:dateTime ) && ( ?var2 <= \"1983-02-31T23:59:59Z\"^^xsd:dateTime ) ) } ",
+    "performance": {
+      "latency_0": 1353.7578582763672,
+      "latency_1": 1341.1376476287842,
+      "latency_2": 1352.9117107391355,
+      "mean_latency": 1349.2690722147624,
+      "min_latency": 1341.1376476287842,
+      "max_latency": 1353.7578582763672,
+      "time_outs": 0
+    }
+  },
+  {
+    "query_id": "http://lsq.aksw.org/lsqQuery-oA2ZSGTN5HRCIOIxaGal9BOE1AHwJzbrquCixR5uZ70",
+    "query_text": "PREFIX xsd: <http://www.w3.org/2001/XMLSchema#> PREFIX wdt: <http://www.wikidata.org/prop/direct/> SELECT   ?var1 WHERE { ?var1 wdt:P569 ?var2 FILTER ( ( ?var2 >= \"1957-01-01T00:00:00Z\"^^xsd:dateTime ) && ( ?var2 <= \"1957-12-31T23:59:59Z\"^^xsd:dateTime ) ) } ",
+    "performance": {
+      "latency_0": 1780.027151107788,
+      "latency_1": 1765.8731937408447,
+      "latency_2": 1775.1288414001465,
+      "mean_latency": 1773.6763954162598,
+      "min_latency": 1765.8731937408447,
+      "max_latency": 1780.027151107788,
+      "time_outs": 0
+    }
+  },
+  {
+    "query_id": "http://lsq.aksw.org/lsqQuery-p31eNJGUN-vo0166D3oYbyWlgzbrpsHlAA4kBa0Ie4o",
+    "query_text": "PREFIX wde: <http://www.wikidata.org/entity/> PREFIX wdt: <http://www.wikidata.org/prop/direct/> SELECT ?var1 WHERE { ?var1 wdt:P31 wde:Q484170 } ",
+    "performance": {
+      "latency_0": 1539.9181842803955,
+      "latency_1": 1534.0278148651123,
+      "latency_2": 1550.18949508667,
+      "mean_latency": 1541.3784980773926,
+      "min_latency": 1534.0278148651123,
+      "max_latency": 1550.18949508667,
+      "time_outs": 0
+    }
+  },
+  {
+    "query_id": "http://lsq.aksw.org/lsqQuery-I2gX6krd8Tu5baheNklqnl8BXJQMOoCTaYiHA8HtDwk",
+    "query_text": "PREFIX wde: <http://www.wikidata.org/entity/> PREFIX wdt: <http://www.wikidata.org/prop/direct/> SELECT   ?var1 WHERE { ?var1 wdt:P136 wde:Q8261 } ",
+    "performance": {
+      "latency_0": 1285.9959602355957,
+      "latency_1": 1294.6784496307373,
+      "latency_2": 1302.9489517211914,
+      "mean_latency": 1294.5411205291748,
+      "min_latency": 1285.9959602355957,
+      "max_latency": 1302.9489517211914,
+      "time_outs": 0
+    }
+  },
+  {
+    "query_id": "http://lsq.aksw.org/lsqQuery-_0b51ijKwJpW_wFFNI-fpLKAm4IQfVKnfmAiPvkF6Ns",
+    "query_text": "PREFIX wde: <http://www.wikidata.org/entity/> SELECT ?var1 WHERE { ?var1 <http://www.wikidata.org/prop/direct/P31>/(<http://www.wikidata.org/prop/direct/P279>)* wde:Q484170 } ",
+    "performance": {
+      "latency_0": 1522.6755142211914,
+      "latency_1": 1521.3909149169922,
+      "latency_2": 1510.6115341186523,
+      "mean_latency": 1518.2259877522786,
+      "min_latency": 1510.6115341186523,
+      "max_latency": 1522.6755142211914,
+      "time_outs": 0
+    }
+  },
+  {
+    "query_id": "http://lsq.aksw.org/lsqQuery-zLonjW38dNFk9cdkLgWGvRoheMoqPfxPiOqwnuCmRDYzeroOrMore",
+    "query_text": "PREFIX wde: <http://www.wikidata.org/entity/> SELECT ?var1 WHERE { ?var1 <http://www.wikidata.org/prop/direct/P31>/(<http://www.wikidata.org/prop/direct/P279>)* wde:Q814610 } ",
+    "performance": {
+      "latency_0": 2032.4068069458008,
+      "latency_1": 2010.824203491211,
+      "latency_2": 2022.367000579834,
+      "mean_latency": 2021.866003672282,
+      "min_latency": 2010.824203491211,
+      "max_latency": 2032.4068069458008,
+      "time_outs": 0
+    }
+  },
+  {
+    "query_id": "http://lsq.aksw.org/lsqQuery-L4uXy26Awn1jmcSARqLLm_S3rwFX-MNzC_yPaabQzbQzeroOrMore",
+    "query_text": "PREFIX wde: <http://www.wikidata.org/entity/> PREFIX wdt: <http://www.wikidata.org/prop/direct/> SELECT ?var1 WHERE { ?var1 wdt:P131 ?var2 . ?var3 (wdt:P150)* ?var2 . ?var3 (wdt:P131)* wde:Q1200 . ?var1 wdt:P31 ?var4 . ?var4 (wdt:P279)* wde:Q473972 } ",
+    "performance": {
+      "latency_0": 1807.5358867645264,
+      "latency_1": 1812.0265007019043,
+      "latency_2": 1987.4794483184808,
+      "mean_latency": 1869.0139452616368,
+      "min_latency": 1807.5358867645264,
+      "max_latency": 1987.4794483184808,
+      "time_outs": 0
+    }
+  },
+  {
+    "query_id": "http://lsq.aksw.org/lsqQuery-oMHObA_PKN02n1lKTobOYvDkROrsHqfIE9H8hnBIS80zeroOrMore",
+    "query_text": "PREFIX xsd: <http://www.w3.org/2001/XMLSchema#> PREFIX wde: <http://www.wikidata.org/entity/> PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#> PREFIX wdt: <http://www.wikidata.org/prop/direct/> SELECT ?var1 ?var2 WHERE { ?var1 wdt:P106/(wdt:P279)* wde:Q26270618 OPTIONAL { ?var1 rdfs:label ?var3 FILTER ( lang(?var3) = \"de\" ) } FILTER ( ! bound(?var3) ) OPTIONAL { ?var1 wdt:P27 ?var2 } } ",
+    "performance": {
+      "latency_0": 1258.0504417419434,
+      "latency_1": 1257.8771114349363,
+      "latency_2": 1259.103775024414,
+      "mean_latency": 1258.343776067098,
+      "min_latency": 1257.8771114349363,
+      "max_latency": 1259.103775024414,
+      "time_outs": 0
+    }
+  },
+  {
+    "query_id": "http://lsq.aksw.org/lsqQuery-zsN0KYCv71rn5WOcRpDMB8marycPg-LSnX4tq5mQDNg",
+    "query_text": "PREFIX wde: <http://www.wikidata.org/entity/> PREFIX wdt: <http://www.wikidata.org/prop/direct/> SELECT ?var1 ?var1Label WHERE { ?var2 wdt:P31 wde:Q4167836 } ",
+    "performance": {
+      "latency_0": 1757.2665214538574,
+      "latency_1": 1696.8140602111816,
+      "latency_2": 1711.7736339569092,
+      "mean_latency": 1721.9514052073162,
+      "min_latency": 1696.8140602111816,
+      "max_latency": 1757.2665214538574,
+      "time_outs": 0
+    }
+  },
+  {
+    "query_id": "http://lsq.aksw.org/847",
+    "query_text": "SELECT * WHERE { ?x1 <http://www.wikidata.org/prop/direct/P31> <http://www.wikidata.org/entity/Q2225692> . ?x1 <http://www.wikidata.org/prop/direct/P625> ?x2 . }",
+    "performance": {
+      "latency_0": 2099.320650100708,
+      "latency_1": 2097.79691696167,
+      "latency_2": 2104.901075363159,
+      "mean_latency": 2100.672880808512,
+      "min_latency": 2097.79691696167,
+      "max_latency": 2104.901075363159,
+      "time_outs": 0
+    }
+  },
+  {
+    "query_id": "http://lsq.aksw.org/lsqQuery-aPq7sIyeG7VGyTKA0R2aIAx5HMLP1y3ESw4ojnYmjJ0",
+    "query_text": "PREFIX xsd: <http://www.w3.org/2001/XMLSchema#> PREFIX wdt: <http://www.wikidata.org/prop/direct/> SELECT   ?var1 WHERE { ?var1 wdt:P570 ?var2 FILTER ( ( ?var2 >= \"1964-09-01T00:00:00Z\"^^xsd:dateTime ) && ( ?var2 <= \"1964-09-31T23:59:59Z\"^^xsd:dateTime ) ) } ",
+    "performance": {
+      "latency_0": 1844.5467948913567,
+      "latency_1": 1775.2203941345217,
+      "latency_2": 1799.1838455200195,
+      "mean_latency": 1806.3170115153,
+      "min_latency": 1775.2203941345217,
+      "max_latency": 1844.5467948913567,
+      "time_outs": 0
+    }
+  },
+  {
+    "query_id": "http://lsq.aksw.org/lsqQuery-8RPZ5vOqbC9Y3NG3U3rhtoW6IP3Ek3PuFG1WKtPaLnEzeroOrMore",
+    "query_text": "PREFIX wde: <http://www.wikidata.org/entity/> SELECT ?var1 WHERE { ?var1 <http://www.wikidata.org/prop/direct/P31>/(<http://www.wikidata.org/prop/direct/279>)* wde:Q33506 } ",
+    "performance": {
+      "latency_0": 1609.0538501739502,
+      "latency_1": 1608.2994937896729,
+      "latency_2": 1621.0651397705078,
+      "mean_latency": 1612.8061612447102,
+      "min_latency": 1608.2994937896729,
+      "max_latency": 1621.0651397705078,
+      "time_outs": 0
+    }
+  },
+  {
+    "query_id": "http://lsq.aksw.org/lsqQuery-tu8q4ACClfmyHbOjzfiA3YelRxdc2B4NgafeCWXI2qUzeroOrMore",
+    "query_text": "PREFIX wde: <http://www.wikidata.org/entity/> PREFIX wdt: <http://www.wikidata.org/prop/direct/> SELECT ?var1 WHERE { ?var1 wdt:P31 wde:Q8502 . ?var1 (wdt:P131)* wde:Q55 } ",
+    "performance": {
+      "latency_0": 1286.6449356079102,
+      "latency_1": 1299.0400791168213,
+      "latency_2": 1346.7578887939453,
+      "mean_latency": 1310.8143011728923,
+      "min_latency": 1286.6449356079102,
+      "max_latency": 1346.7578887939453,
+      "time_outs": 0
+    }
+  },
+  {
+    "query_id": "http://lsq.aksw.org/lsqQuery-LMf4-5l5-ERsRqrKDE82FapCRk48dYPZsG1VzQlHmBk",
+    "query_text": "PREFIX wde: <http://www.wikidata.org/entity/> PREFIX wdt: <http://www.wikidata.org/prop/direct/> SELECT ?var1 ?var2 WHERE { ?var1 wdt:P31 wde:Q11424 ; wdt:P1712 ?var2 } ",
+    "performance": {
+      "latency_0": 1267.9626941680908,
+      "latency_1": 1342.7557945251465,
+      "latency_2": 1267.5631046295166,
+      "mean_latency": 1292.7605311075847,
+      "min_latency": 1267.5631046295166,
+      "max_latency": 1342.7557945251465,
+      "time_outs": 0
+    }
+  },
+  {
+    "query_id": "http://lsq.aksw.org/lsqQuery-N9mPpq6mtIBM41Wxax7D0TMOEnrnMK42Ow-mnsDwiwM",
+    "query_text": "PREFIX xsd: <http://www.w3.org/2001/XMLSchema#> PREFIX wdt: <http://www.wikidata.org/prop/direct/> SELECT   ?var1 WHERE { ?var1 wdt:P570 ?var2 FILTER ( ( ?var2 >= \"1987-09-01T00:00:00Z\"^^xsd:dateTime ) && ( ?var2 <= \"1987-09-31T23:59:59Z\"^^xsd:dateTime ) ) } ",
+    "performance": {
+      "latency_0": 1165.083408355713,
+      "latency_1": 1135.5705261230469,
+      "latency_2": 1138.535737991333,
+      "mean_latency": 1146.396557490031,
+      "min_latency": 1135.5705261230469,
+      "max_latency": 1165.083408355713,
+      "time_outs": 0
+    }
+  },
+  {
+    "query_id": "http://lsq.aksw.org/lsqQuery-IUK45fMFzY8o_gaPq8hlrXiEOUGYkLr0W9TwDr3Ftj8",
+    "query_text": "PREFIX wde: <http://www.wikidata.org/entity/> PREFIX wdt: <http://www.wikidata.org/prop/direct/> SELECT ?var1 ?var2 WHERE { ?var1 wdt:P31 wde:Q11424 ; wdt:P1448 ?var2 } ",
+    "performance": {
+      "latency_0": 1053.6324977874756,
+      "latency_1": 1058.1767559051514,
+      "latency_2": 1121.0441589355469,
+      "mean_latency": 1077.6178042093914,
+      "min_latency": 1053.6324977874756,
+      "max_latency": 1121.0441589355469,
+      "time_outs": 0
+    }
+  },
+  {
+    "query_id": "http://lsq.aksw.org/lsqQuery-Gs5pnzh6YIAoLGLLV9jHlKjx5M64zdeZUPqElZNBHss",
+    "query_text": "PREFIX xsd: <http://www.w3.org/2001/XMLSchema#> PREFIX wde: <http://www.wikidata.org/entity/> PREFIX wdt: <http://www.wikidata.org/prop/direct/> SELECT (concat(\"string1\", str(?var1), \"string2\") AS ?var2) WHERE { ?var3 wdt:P31 wde:Q4830453 ; wdt:P154 ?var1 } ",
+    "performance": {
+      "latency_0": 1056.0226440429688,
+      "latency_1": 1120.736837387085,
+      "latency_2": 1068.343162536621,
+      "mean_latency": 1081.7008813222249,
+      "min_latency": 1056.0226440429688,
+      "max_latency": 1120.736837387085,
+      "time_outs": 0
+    }
+  },
+  {
+    "query_id": "http://lsq.aksw.org/1140",
+    "query_text": "SELECT * WHERE { ?x1 <http://www.wikidata.org/prop/direct/P17> ?x2 . ?x2 <http://www.wikidata.org/prop/direct/P297> ?x3 . ?x1 <http://www.wikidata.org/prop/direct/P31> <http://www.wikidata.org/entity/Q3918> . OPTIONAL { ?x1 <http://www.wikidata.org/prop/direct/P1449> ?x4 . } }",
+    "performance": {
+      "latency_0": 1516.7338848114014,
+      "latency_1": 1501.7101764678955,
+      "latency_2": 1538.0964279174805,
+      "mean_latency": 1518.846829732259,
+      "min_latency": 1501.7101764678955,
+      "max_latency": 1538.0964279174805,
+      "time_outs": 0
+    }
+  },
+  {
+    "query_id": "http://lsq.aksw.org/lsqQuery-CUdjGciwig-OcuaMxZQT8fz_mbf6-u5GnlJniYxYiu0",
+    "query_text": "PREFIX xsd: <http://www.w3.org/2001/XMLSchema#> PREFIX wde: <http://www.wikidata.org/entity/> PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#> PREFIX wdt: <http://www.wikidata.org/prop/direct/> SELECT * WHERE { wde:Q5799148 rdfs:label ?var1Label OPTIONAL { wde:Q5799148 wdt:P31 ?var2 } OPTIONAL { wde:Q5799148 wdt:P361 ?var3 } OPTIONAL { wde:Q5799148 wdt:P18 ?var4 } OPTIONAL { wde:Q5799148 wdt:P571 ?var5 } OPTIONAL { wde:Q5799148 wdt:P135 ?var6 } OPTIONAL { wde:Q5799148 wdt:P17 ?var7 } OPTIONAL { wde:Q5799148 wdt:P276 ?var8 } OPTIONAL { wde:Q5799148 wdt:P136 ?var9 } OPTIONAL { wde:Q5799148 wdt:P170 ?var10 } OPTIONAL { wde:Q5799148 wdt:P495 ?var11 } OPTIONAL { wde:Q5799148 wdt:P2048 ?var12 } OPTIONAL { wde:Q5799148 wdt:P2049 ?var13 } OPTIONAL { wde:Q5799148 wdt:P186 ?var14 } OPTIONAL { wde:Q5799148 wdt:P180 ?var15 } OPTIONAL { wde:Q5799148 wdt:P195 ?var16 } OPTIONAL { wde:Q5799148 wdt:P217 ?var17 } OPTIONAL { wde:Q5799148 wdt:P973 ?var18 } OPTIONAL { wde:Q5799148 wdt:P1257 ?var19 } FILTER langMatches(lang(?var1Label), \"ES\") } ",
+    "performance": {
+      "latency_0": 1787.0242595672607,
+      "latency_1": 1779.1874408721924,
+      "latency_2": 1791.1324501037598,
+      "mean_latency": 1785.7813835144043,
+      "min_latency": 1779.1874408721924,
+      "max_latency": 1791.1324501037598,
+      "time_outs": 0
+    }
+  },
+  {
+    "query_id": "http://lsq.aksw.org/lsqQuery-YmXrViAF2TPCWvM_vnhthISEeK9QjeZ7ClYFVLLiPaE",
+    "query_text": "PREFIX wde: <http://www.wikidata.org/entity/> PREFIX wdt: <http://www.wikidata.org/prop/direct/> SELECT ?var1 ?var2 ?var3 WHERE { ?var4 wdt:P20 wde:Q64 . ?var5 wdt:P361 wde:Q64 ; wdt:P625 ?var3 . ?var4 wdt:P570 ?var2 ; wdt:P1559 ?var1 } ",
+    "performance": {
+      "latency_0": 1117.28835105896,
+      "latency_1": 1163.9070510864258,
+      "latency_2": 1140.993356704712,
+      "mean_latency": 1140.729586283366,
+      "min_latency": 1117.28835105896,
+      "max_latency": 1163.9070510864258,
+      "time_outs": 0
+    }
+  },
+  {
+    "query_id": "http://lsq.aksw.org/lsqQuery-RwsSmwfHTkcN9n3nqSWcEyp5KwJ8DTDTkmPPFecw_Q4",
+    "query_text": "PREFIX wdt: <http://www.wikidata.org/prop/direct/> PREFIX url: <http://schema.org/> SELECT ?var1 WHERE { ?var1 wdt:P762 _:b0 OPTIONAL { ?var1 url:description ?var2 } FILTER ( ! bound(?var2) ) } ",
+    "performance": {
+      "latency_0": 1713.1741046905518,
+      "latency_1": 1687.0598793029783,
+      "latency_2": 1704.8726081848145,
+      "mean_latency": 1701.7021973927815,
+      "min_latency": 1687.0598793029783,
+      "max_latency": 1713.1741046905518,
+      "time_outs": 0
+    }
+  },
+  {
+    "query_id": "http://lsq.aksw.org/lsqQuery-AmGSzq1cMSaAYOXmaAHdR1aEOfW8b4VUKh-5zjCuSDk",
+    "query_text": "PREFIX wde: <http://www.wikidata.org/entity/> SELECT ?var1 ?var2 WHERE { ?var1 ?var2 wde:Q417841 } ",
+    "performance": {
+      "latency_0": 1920.3567504882808,
+      "latency_1": 1951.2932300567627,
+      "latency_2": 1920.790672302246,
+      "mean_latency": 1930.813550949097,
+      "min_latency": 1920.3567504882808,
+      "max_latency": 1951.2932300567627,
+      "time_outs": 0
+    }
+  },
+  {
+    "query_id": "http://lsq.aksw.org/lsqQuery-NWaUSG4kT9vidCqF5oax8rNsbmO0f8oNRQ0YYoHzzA8zeroOrMore",
+    "query_text": "PREFIX wde: <http://www.wikidata.org/entity/> PREFIX wdt: <http://www.wikidata.org/prop/direct/> SELECT ?var1 WHERE { ?var1 wdt:P105 wde:Q7432 ; wdt:P171 ?var2 . ?var2 (wdt:P171)* wde:Q5113 } ",
+    "performance": {
+      "latency_0": 1145.9956169128418,
+      "latency_1": 1160.6431007385254,
+      "latency_2": 1171.8533039093018,
+      "mean_latency": 1159.497340520223,
+      "min_latency": 1145.9956169128418,
+      "max_latency": 1171.8533039093018,
+      "time_outs": 0
+    }
+  },
+  {
+    "query_id": "http://lsq.aksw.org/lsqQuery-BzSs1KiO_D8-WUYaRYtkS5wngdFXKUVdw5YnAfG2OpI",
+    "query_text": "PREFIX xsd: <http://www.w3.org/2001/XMLSchema#> PREFIX wdt: <http://www.wikidata.org/prop/direct/> SELECT   ?var1 WHERE { ?var1 wdt:P569 ?var2 FILTER ( ( ?var2 >= \"1900-01-01T00:00:00Z\"^^xsd:dateTime ) && ( ?var2 <= \"1900-12-31T23:59:59Z\"^^xsd:dateTime ) ) } ",
+    "performance": {
+      "latency_0": 1161.167860031128,
+      "latency_1": 1167.6945686340332,
+      "latency_2": 1242.8648471832275,
+      "mean_latency": 1190.5757586161296,
+      "min_latency": 1161.167860031128,
+      "max_latency": 1242.8648471832275,
+      "time_outs": 0
+    }
+  },
+  {
+    "query_id": "http://lsq.aksw.org/lsqQuery-nzr_QtmCTt2vrqpiSYf1gWWKaEvAhulSzl3hNqd_ipw",
+    "query_text": "PREFIX xsd: <http://www.w3.org/2001/XMLSchema#> PREFIX wdt: <http://www.wikidata.org/prop/direct/> SELECT   ?var1 WHERE { ?var1 wdt:P569 ?var2 FILTER ( ( ?var2 >= \"1937-01-01T00:00:00Z\"^^xsd:dateTime ) && ( ?var2 <= \"1937-12-31T23:59:59Z\"^^xsd:dateTime ) ) } ",
+    "performance": {
+      "latency_0": 1306.6818714141846,
+      "latency_1": 1290.475845336914,
+      "latency_2": 1317.514181137085,
+      "mean_latency": 1304.8906326293943,
+      "min_latency": 1290.475845336914,
+      "max_latency": 1317.514181137085,
+      "time_outs": 0
+    }
+  },
+  {
+    "query_id": "http://lsq.aksw.org/1286",
+    "query_text": "SELECT * WHERE { ?x1 <http://www.wikidata.org/prop/direct/P31> <http://www.wikidata.org/entity/Q3624078> . OPTIONAL { ?x1 <http://www.wikidata.org/prop/direct/P30> ?x2 . } OPTIONAL { ?x1 <http://www.wikidata.org/prop/direct/P37> ?x3 . } OPTIONAL { ?x3 <http://www.wikidata.org/prop/direct/P220> ?x4 . } }",
+    "performance": {
+      "latency_0": 1326.304912567139,
+      "latency_1": 1306.0462474822998,
+      "latency_2": 1313.7192726135254,
+      "mean_latency": 1315.3568108876543,
+      "min_latency": 1306.0462474822998,
+      "max_latency": 1326.304912567139,
+      "time_outs": 0
+    }
+  },
+  {
+    "query_id": "http://lsq.aksw.org/additionalWikidata97268",
+    "query_text": "SELECT( COUNT (   ?var1 ) AS ?var2 ) WHERE { ?var3 <http://www.wikidata.org/prop/direct/P106> <http://www.wikidata.org/entity/Q6625963> . ?var3 <http://www.wikidata.org/prop/direct/P1559> ?var1 . ?var3 <http://www.w3.org/2000/01/rdf-schema#label> ?var4Label . ?var3 <http://schema.org/description> ?var5 . ?var3 <http://www.wikidata.org/prop/direct/P18> ?var6 . ?var3 <http://www.wikidata.org/prop/direct/P856> ?var7 . ?var3 <http://www.wikidata.org/prop/direct/P800> _:blankNode . _:blankNode <http://www.w3.org/2000/01/rdf-schema#label> ?var8 . _:blankNode <http://www.wikidata.org/prop/direct/P31> <http://www.wikidata.org/entity/Q571> . OPTIONAL { ?var3 <http://www.wikidata.org/prop/direct/P2013> ?var9 . } OPTIONAL { ?var3 <http://www.wikidata.org/prop/direct/P2963> ?var10 . } OPTIONAL { ?var3 <http://www.wikidata.org/prop/direct/P2002> ?var11 . } OPTIONAL { ?var3 <http://www.wikidata.org/prop/direct/P109> ?var12 . } OPTIONAL { ?var3 <http://www.wikidata.org/prop/direct/P2963> ?var10 . } OPTIONAL { ?var3 <http://www.wikidata.org/prop/direct/P2984> ?var13 . } OPTIONAL { ?var3 <http://www.wikidata.org/prop/direct/P2003> ?var14 . } OPTIONAL { ?var3 <http://www.wikidata.org/prop/direct/P2397> ?var15 . } OPTIONAL { ?var3 <http://www.wikidata.org/prop/direct/P1902> ?var16 . } OPTIONAL { ?var3 <http://www.wikidata.org/prop/direct/P4265> ?var17 . } OPTIONAL { ?var3 <http://www.wikidata.org/prop/direct/P3579> ?var18 . } OPTIONAL { ?var3 <http://www.wikidata.org/prop/direct/P3943> ?var19 . } OPTIONAL { ?var3 <http://www.wikidata.org/prop/direct/P3185> ?var20 . } OPTIONAL { ?var3 <http://www.wikidata.org/prop/direct/P3258> ?var21 . } OPTIONAL { ?var3 <http://www.wikidata.org/prop/direct/P2850> ?var22 . } OPTIONAL { ?var3 <http://www.wikidata.org/prop/direct/P3040> ?var23 . } OPTIONAL { ?var3 <http://www.wikidata.org/prop/direct/P2035> ?var24 . } OPTIONAL { ?var3 <http://www.wikidata.org/prop/direct/P3276> ?var25 . } FILTER ( ( ( LANG ( ?var4Label ) = \"en\" ) && ( LANG ( ?var5 ) = \"en\" ) && ( LANG ( ?var8 ) = \"en\" ) ) ) . } ",
+    "performance": {
+      "latency_0": 1287.3709201812744,
+      "latency_1": 1368.903875350952,
+      "latency_2": 1378.50022315979,
+      "mean_latency": 1344.925006230672,
+      "min_latency": 1287.3709201812744,
+      "max_latency": 1378.50022315979,
+      "time_outs": 0
+    }
+  },
+  {
+    "query_id": "http://lsq.aksw.org/lsqQuery-b5l38sI8hvrKLiy4ECBPNUA-c2WF0RxkB9CTl5IAOsw",
+    "query_text": "PREFIX wde: <http://www.wikidata.org/entity/> PREFIX wdt: <http://www.wikidata.org/prop/direct/> SELECT * WHERE { ?var1 wdt:P31 wde:Q14204246 } ",
+    "performance": {
+      "latency_0": 1064.25142288208,
+      "latency_1": 1099.8990535736084,
+      "latency_2": 1066.9193267822266,
+      "mean_latency": 1077.0232677459717,
+      "min_latency": 1064.25142288208,
+      "max_latency": 1099.8990535736084,
+      "time_outs": 0
+    }
+  },
+  {
+    "query_id": "http://lsq.aksw.org/489",
+    "query_text": "SELECT * WHERE { ?x1 <http://www.wikidata.org/prop/direct/P131> ?x2 . ?x1 <http://www.wikidata.org/prop/direct/P138> ?x3 . ?x1 <http://www.wikidata.org/prop/direct/P17> <http://www.wikidata.org/entity/Q142> . ?x3 <http://www.wikidata.org/prop/direct/P31> <http://www.wikidata.org/entity/Q5> . ?x1 <http://www.wikidata.org/prop/direct/P31> <http://www.wikidata.org/entity/Q79007> . }",
+    "performance": {
+      "latency_0": 1163.456916809082,
+      "latency_1": 1158.4842205047607,
+      "latency_2": 1173.3551025390625,
+      "mean_latency": 1165.098746617635,
+      "min_latency": 1158.4842205047607,
+      "max_latency": 1173.3551025390625,
+      "time_outs": 0
+    }
+  },
+  {
+    "query_id": "http://lsq.aksw.org/lsqQuery-c2tFSKvbrsi7Qzlv6Phlwfkn9onBznhoq21Uxeo99ps",
+    "query_text": "PREFIX wde: <http://www.wikidata.org/entity/> PREFIX wdt: <http://www.wikidata.org/prop/direct/> SELECT   ?var1 ?var2 WHERE { ?var1 wdt:P31 wde:Q5 ; wdt:P21 wde:Q6581072 ; wdt:P27 wde:Q29 OPTIONAL { ?var1 wdt:P569 ?var2 } } ",
+    "performance": {
+      "latency_0": 1861.0279560089111,
+      "latency_1": 1849.939584732056,
+      "latency_2": 1862.1833324432373,
+      "mean_latency": 1857.716957728068,
+      "min_latency": 1849.939584732056,
+      "max_latency": 1862.1833324432373,
+      "time_outs": 0
+    }
+  }
+]
